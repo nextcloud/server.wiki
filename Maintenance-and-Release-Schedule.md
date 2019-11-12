@@ -22,6 +22,3 @@
 * RC 1: 2020-01-02
 * RC 2: 2020-01-09
 * Release: 2020-01-16
-
-
-For more details about the planning check out the [documentation page](https://docs.nextcloud.com/server/stable/admin_manual/release_schedule.html).
