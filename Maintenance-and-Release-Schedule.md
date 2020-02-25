@@ -13,6 +13,14 @@
  
 ## Nextcloud 19
 
-* TBD
+Preliminary 19 schedule
+
+* Beta1: 02-04-2020
+* Beta2: 09-04-2020
+* Beta3: 16-04-2020
+* Beta4: 30-04-2020
+* RC2: 07-05-2020
+* RC2: 14-05-2020
+* Release: 21-05-2020
 
 For more details about the planning check out the [documentation page](https://docs.nextcloud.com/server/stable/admin_manual/release_schedule.html).
