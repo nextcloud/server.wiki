@@ -41,7 +41,7 @@
 | [files_versions](https://github.com/nextcloud/server/tree/master/apps/files_versions) | [@schiessle] |
 | [firstrunwizard](https://github.com/nextcloud/firstrunwizard) | [@jancborchardt] |
 | [gallery](https://github.com/owncloud/gallery) | [@oparoz] |
-| [mail](https://github.com/owncloud/mail) | [@ChristophWurst], [@Gomez], [@jancborchardt] |
+| [mail](https://github.com/nextcloud/mail) | [@ChristophWurst], [@rullzer], [@GretaD], [@StCyr], [@jancborchardt] |
 | [notifications](https://github.com/nextcloud/notifications) | [@nickvergessen] |
 | [news](https://github.com/nextcloud/news) | [@cosenal], [@BernhardPosselt] |
 | [password_policy](https://github.com/nextcloud/password_policy) | [@schiessle], [@LukasReschke] |
@@ -67,6 +67,7 @@
 [@enoch85]: https://github.com/enoch85
 [@georgehrke]: https://github.com/georgehrke
 [@Gomez]: https://github.com/gomez
+[@GretaD]: https://github.com/GretaD
 [@Henni]: https://github.com/Henni
 [@icewind1991]: https://github.com/icewind1991
 [@jancborchardt]: https://github.com/jancborchardt
@@ -82,6 +83,7 @@
 [@violoncelloCH]: https://github.com/violoncelloCH
 [@kyrofa]: https://github.com/kyrofa
 [@raghunayyar]: https://github.com/raghunayyar
+[@StCyr]: https://github.com/StCyr
 [@tcitworld]: https://github.com/tcitworld
 [@timar]: https://github.com/timar
 [@pranavk]: https://github.com/pranavk
