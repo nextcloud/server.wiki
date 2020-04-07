@@ -7,10 +7,6 @@ Welcome to the server wiki!
 ## Want to see Nextcloud in your native language?
 * [Translation knowledge -valid for complete nextcloud project-](https://github.com/nextcloud/server/wiki/Translation-knowledge-(valid-for-whole-nextcloud-project))
 
-## Maintainers
-
-* [List of Maintainers](https://github.com/nextcloud/server/wiki/Maintainers)
-
 ## Release work
 
 * [Todos before a release](https://github.com/nextcloud/server/wiki/Todos-before-a-release)
