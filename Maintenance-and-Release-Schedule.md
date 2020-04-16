@@ -18,7 +18,9 @@ Preliminary 19 schedule
 * Beta1: 02-04-2020
 * Beta2: 09-04-2020
 * Beta3: 16-04-2020
-* Beta4: 30-04-2020
+* Beta4: 16-04-2020
+* Beta5: 23-04-2020
+* Beta6: 30-04-2020
 * RC1: 07-05-2020 - **string freeze**
 * RC2: 14-05-2020
 * Release: 21-05-2020
