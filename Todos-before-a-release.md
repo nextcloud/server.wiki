@@ -37,6 +37,12 @@ Check list for a release (copy it to a ticket and then tick of the checkboxes):
 * [ ] send newsletter
 * [ ] post on social media
 
+# Enterprise version
+
+* [ ] fetch latest updater server version for customer updater server
+* [ ] build and upload enterprise version
+* [ ] update customer updater server with enterprise version
+
 # Post processing (non-coding)
 
 * [ ] update the milestones in all repos (use the [milestone updater](https://github.com/nextcloud/github_helper/tree/master/milestoneupdater) for this)
