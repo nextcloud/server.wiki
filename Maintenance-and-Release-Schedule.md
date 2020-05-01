@@ -23,6 +23,7 @@ Preliminary 19 schedule
 * Beta6: 30-04-2020
 * RC1: 07-05-2020 - **string freeze**
 * RC2: 14-05-2020
-* Release: 21-05-2020
+* RC3: 20-05-2020
+* Release: 26-05-2020
 
 For more details about the planning check out the [documentation page](https://docs.nextcloud.com/server/stable/admin_manual/release_schedule.html).
