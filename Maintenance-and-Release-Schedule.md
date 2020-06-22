@@ -13,3 +13,16 @@
 |  **9** | 2016-03-08        | 2017-04          | 9.0.58 (2017-04-24)      | **End of Life**
  
 For more details about the planning check out the [documentation page](https://docs.nextcloud.com/server/stable/admin_manual/release_schedule.html).
+
+## Nextcloud 19
+
+Preliminary 20 schedule
+
+* Beta1: 02-08-2020
+* Beta2: 09-08-2020
+* Beta3: 16-08-2020
+* Beta4: 23-08-2020
+* RC1: 30-08-2020 - **string freeze**
+* RC2: 06-09-2020
+* RC3: 13-09-2020
+* Release: 20-09-2020
