@@ -14,7 +14,7 @@
  
 For more details about the planning check out the [documentation page](https://docs.nextcloud.com/server/stable/admin_manual/release_schedule.html).
 
-## Nextcloud 19
+## Nextcloud 20
 
 Preliminary 20 schedule
 
