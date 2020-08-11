@@ -18,11 +18,10 @@ For more details about the planning check out the [documentation page](https://d
 
 Preliminary 20 schedule
 
-* Beta1: 2020-08-06
-* Beta2: 2020-08-13
-* Beta3: 2020-08-20
-* Beta4: 2020-08-27
-* RC1: 2020-09-03- **string freeze**
-* RC2: 2020-09-10
-* RC3: 2020-09-17
-* Release: 2020-09-24
+* Beta1: 2020-08-20
+* Beta2: 2020-08-27
+* Beta3: 2020-09-03
+* Beta4: 2020-09-10
+* RC1: 2020-09-17 **string freeze**
+* RC2: 2020-09-24
+* Release: 2020-10-03
