@@ -46,15 +46,18 @@ Check list for a release (copy it to a ticket and then tick of the checkboxes):
 # Post processing (non-coding)
 
 * [ ] update the milestones in all repos (use the [milestone updater](https://github.com/nextcloud/github_helper/tree/master/milestoneupdater) for this)
-* [ ] update app store releases (see [documentation](https://nextcloudappstore.readthedocs.io/en/latest/prodinstall.html#sync-nextcloud-releases-from-github))
 * [ ] update user content proxy of app store (see https://github.com/nextcloud/usercontent.apps.nextcloud.com)
 * [ ] update security scanner
 * [ ] update owncloud-migration config on update server
 * [ ] update install page on website
-* [ ] on minimum PHP version bump: update installer script on download server (see [repo](https://github.com/nextcloud/web-installer))
 * [ ] update portal.nextcloud.com with newest enterprise release link
 * [ ] check wikipedia pages for release information - update pages if necessary
 * [ ] check wikimedia content for outdated media e.g. screenshots
+
+# Post processing (major version)
+
+* [ ] update app store releases (see [documentation](https://nextcloudappstore.readthedocs.io/en/latest/prodinstall.html#sync-nextcloud-releases-from-github))
+* [ ] on minimum PHP version bump: update installer script on download server (see [repo](https://github.com/nextcloud/web-installer))
 * [ ] on stable channel creation: update translation sync containers with new stable channels (translations & translations-app container)
 * [ ] on stable channel creation: update config-convert repo and translations-documentation-sync container
 ```
