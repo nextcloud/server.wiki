@@ -51,7 +51,7 @@ Check list for a release (copy it to a ticket and then tick of the checkboxes):
 * [ ] update security scanner
 * [ ] update owncloud-migration config on update server
 * [ ] update install page on website
-* [ ] update installer script on download server (see [repo](https://github.com/nextcloud/web-installer))
+* [ ] on minimum PHP version bump: update installer script on download server (see [repo](https://github.com/nextcloud/web-installer))
 * [ ] update portal.nextcloud.com with newest enterprise release link
 * [ ] check wikipedia pages for release information - update pages if necessary
 * [ ] check wikimedia content for outdated media e.g. screenshots
