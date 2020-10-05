@@ -1,5 +1,6 @@
 |        | release date      | end of life      | current version          | next version
 |:------:|:------------------|-----------------:|-------------------------:|---------------------------:
+| **20** | 2020-10-03        | 2021-10          | **20.0.0** (2020-19-03)  | *20.0.1 (2020-xx-xx)*
 | **19** | 2020-06-03        | 2021-06          | **19.0.3** (2020-09-10)  | *19.0.4 (2020-10-08)*
 | **18** | 2020-01-16        | 2021-01          | **18.0.9** (2020-09-10)  | *18.0.10 (2020-10-08)*
 | **17** | 2019-09-30        | 2020-10          | **17.0.9** (2020-08-27)  | *17.0.10 (2020-10-08)* **last release**
@@ -14,14 +15,14 @@
  
 For more details about the planning check out the [documentation page](https://docs.nextcloud.com/server/stable/admin_manual/release_schedule.html).
 
-## Nextcloud 20
+## Nextcloud 21
 
-Preliminary 20 schedule
+Preliminary 21 schedule
 
-* Beta1: 2020-08-20
-* Beta2: 2020-08-27
-* Beta3: 2020-09-03
-* Beta4: 2020-09-10
-* RC1: 2020-09-17 **string freeze**
-* RC2: 2020-09-24
-* Release: 2020-10-03
+* Beta1: 202x-xx-xx
+* Beta2: 202x-xx-xx
+* Beta3: 202x-xx-xx
+* Beta4: 202x-xx-xx
+* RC1: 202x-xx-xx **string freeze**
+* RC2: 202x-xx-xx
+* Release: 202x-xx-xx
