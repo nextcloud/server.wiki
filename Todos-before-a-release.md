@@ -62,5 +62,5 @@ Check list for a release (copy it to a ticket and then tick of the checkboxes):
 * [ ] on stable channel creation: update config-convert repo and translations-documentation-sync container
 * [ ] on stable channel creation/retirement: check [dependabot jobs](https://app.dependabot.com/accounts/nextcloud/repos/61813775)
 * [ ] on stable channel creation: change stable symlink on documentation to newest one
-* [ ] on stable channel creation/retirment: check the documentation build jobs for the current set of stable channels
+* [ ] on stable channel creation/retirement: check the documentation build jobs for the current set of stable channels
 ```
