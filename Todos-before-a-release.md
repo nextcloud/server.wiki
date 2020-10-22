@@ -60,5 +60,7 @@ Check list for a release (copy it to a ticket and then tick of the checkboxes):
 * [ ] on minimum PHP version bump: update installer script on download server (see [repo](https://github.com/nextcloud/web-installer))
 * [ ] on stable channel creation: update translation sync containers with new stable channels (translations & translations-app container)
 * [ ] on stable channel creation: update config-convert repo and translations-documentation-sync container
-* [ ] check [dependabot jobs](https://app.dependabot.com/accounts/nextcloud/repos/61813775)
+* [ ] on stable channel creation/retirement: check [dependabot jobs](https://app.dependabot.com/accounts/nextcloud/repos/61813775)
+* [ ] on stable channel creation: change stable symlink on documentation to newest one
+* [ ] on stable channel creation/retirment: check the documentation build jobs for the current set of stable channels
 ```
