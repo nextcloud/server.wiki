@@ -53,6 +53,8 @@ Check list for a release (copy it to a ticket and then tick of the checkboxes):
 * [ ] update portal.nextcloud.com with newest enterprise release link
 * [ ] check wikipedia pages for release information - update pages if necessary
 * [ ] check wikimedia content for outdated media e.g. screenshots
+* [ ] update documentation [min and max EOL versions config](https://github.com/nextcloud/documentation/blob/master/conf.py#L39-L40)
+* [ ] update dependabot supported [stable branch configs](https://github.com/nextcloud/server/blob/master/.github/dependabot.yml)
 
 # Post processing (major version)
 
