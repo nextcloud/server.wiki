@@ -1,5 +1,6 @@
 |        | release date      | end of life      | current version          | next version
 |:------:|:------------------|-----------------:|-------------------------:|---------------------------:
+| **22** | 2021-07-06        | 2022-07          | -                        | -
 | **21** | 2021-02-22        | 2022-02          | **21.0.2** (2021-05-20)  | *21.0.3 (2021-07-01)*
 | **20** | 2020-10-03        | 2021-10          | **20.0.10** (2021-05-20) | *20.0.11 (2021-07-01)*
 | **19** | 2020-06-03        | 2021-06          | **19.0.12** (2021-05-21) | *19.0.13 (2021-07-01)*
@@ -16,6 +17,6 @@
  
 For more details about the planning check out the [documentation page](https://docs.nextcloud.com/server/stable/admin_manual/release_schedule.html).
 
-## Nextcloud 22
+## Nextcloud 23
 
 The schedule is not fully out yet
