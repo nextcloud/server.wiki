@@ -19,4 +19,12 @@ For more details about the planning check out the [documentation page](https://d
 
 ## Nextcloud 23
 
-The schedule is not fully out yet
+Preliminary 23 schedule will be coming soon
+
+    Beta1: 202x-xx-xx
+    Beta2: 202x-xx-xx
+    Beta3: 202x-xx-xx
+    Beta4: 202x-xx-xx
+    RC1: 202x-xx-xx string freeze
+    RC2: 202x-xx-xx
+    Release: 202x-xx-xx
