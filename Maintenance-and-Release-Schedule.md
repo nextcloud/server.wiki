@@ -19,12 +19,17 @@ For more details about the planning check out the [documentation page](https://d
 
 ## Nextcloud 23
 
-Preliminary 23 schedule will be coming soon
+| Cycle | Dates | Special info
+|:---------|:------------------------|:---------------|
+| Sprint 1 | 2021-07-12 - 2021-08-08 |                |
+| Sprint 2 | 2021-08-09 - 2021-09-05 |                |
+| Sprint 3 | 2021-09-06 - 2021-10-03 |                |
+| Buffer   | 2021-10-04              |                |
+| Beta 1   | 2021-10-14              | feature freeze |
+| Beta 2   | 2021-10-21              |                |
+| Beta 3   | 2021-10-28              |                |
+| Beta 4   | 2021-11-04              |                |
+| RC 1     | 2021-11-11              | string freeze  |
+| RC 2     | 2021-11-18              |                |
+| Final    | 2021-12-01              |                |
 
-    Beta1: 202x-xx-xx
-    Beta2: 202x-xx-xx
-    Beta3: 202x-xx-xx
-    Beta4: 202x-xx-xx
-    RC1: 202x-xx-xx string freeze
-    RC2: 202x-xx-xx
-    Release: 202x-xx-xx
