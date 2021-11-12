@@ -30,6 +30,7 @@ For more details about the planning check out the [documentation page](https://d
 | Beta 3   | 2021-10-28              |                |
 | Beta 4   | 2021-11-04              |                |
 | RC 1     | 2021-11-11              | string freeze  |
-| RC 2     | 2021-11-18              |                |
+| RC 2     | 2021-11-12              |                |
+| RC 3     | 2021-11-18              |                |
 | Final    | 2021-12-01              |                |
 
