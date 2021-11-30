@@ -1,5 +1,6 @@
 |        | release date      | end of life      | current version          | next version
 |:------:|:------------------|-----------------:|-------------------------:|---------------------------:
+| **23** | 2021-11-30        | 2022-12          | **23.0.0** (2021-11-30)  | 23.0.1 (2021-12-23?)
 | **22** | 2021-07-06        | 2022-07          | **22.2.3** (2021-11-15)  | 22.2.4 (2021-12-23?)
 | **21** | 2021-02-22        | 2022-02          | **21.0.7** (2021-11-15)  | 21.0.8 (2021-12-23?)
 | **20** | 2020-10-03        | 2021-11          | 20.0.14 (2021-11-11)     | **End of Life**
@@ -17,20 +18,20 @@
  
 For more details about the planning check out the [documentation page](https://docs.nextcloud.com/server/stable/admin_manual/release_schedule.html).
 
-## Nextcloud 23
+## Nextcloud 24
 
 | Cycle | Dates | Special info
 |:---------|:------------------------|:---------------|
-| Sprint 1 | 2021-07-12 - 2021-08-08 |                |
-| Sprint 2 | 2021-08-09 - 2021-09-05 |                |
-| Sprint 3 | 2021-09-06 - 2021-10-03 |                |
-| Buffer   | 2021-10-04              |                |
-| Beta 1   | 2021-10-14              | feature freeze |
-| Beta 2   | 2021-10-21              |                |
-| Beta 3   | 2021-10-28              |                |
-| Beta 4   | 2021-11-04              |                |
-| RC 1     | 2021-11-11              | string freeze  |
-| RC 2     | 2021-11-12              |                |
-| RC 3     | 2021-11-18              |                |
-| Final    | 2021-12-01              |                |
+| Sprint 1 | tba |                |
+| Sprint 2 | tba |                |
+| Sprint 3 | tba |                |
+| Buffer   | tba              |                |
+| Beta 1   | tba              | feature freeze |
+| Beta 2   | tba              |                |
+| Beta 3   | tba              |                |
+| Beta 4   | tba              |                |
+| RC 1     | tba              | string freeze  |
+| RC 2     | tba              |                |
+| RC 3     | tba              |                |
+| Final    | tba              |                |
 
