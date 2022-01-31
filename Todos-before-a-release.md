@@ -55,6 +55,7 @@ Check list for a release (copy it to a ticket and then tick of the checkboxes):
 * [ ] check wikimedia content for outdated media e.g. screenshots
 * [ ] update documentation [min and max EOL versions config](https://github.com/nextcloud/documentation/blob/master/conf.py#L39-L40)
 * [ ] update dependabot supported [stable branch configs](https://github.com/nextcloud/server/blob/master/.github/dependabot.yml)
+* [ ] schedule a retrospective if applicable
 
 # Post processing (major version)
 
@@ -65,4 +66,5 @@ Check list for a release (copy it to a ticket and then tick of the checkboxes):
 * [ ] on stable channel creation/retirement: check [dependabot jobs](https://app.dependabot.com/accounts/nextcloud/repos/61813775)
 * [ ] on stable channel creation: change stable symlink on documentation to newest one
 * [ ] on stable channel creation/retirement: check the documentation build jobs for the current set of stable channels
+* [ ] schedule a retrospective if applicable
 ```
