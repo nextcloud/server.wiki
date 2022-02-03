@@ -1,4 +1,4 @@
-23.0.1, 22.2.4 and 21.0.8 have been put on hold.
+:warning: 23.0.1, 22.2.4 and 21.0.8 have been put on hold.
 
 |        | release date      | end of life      | current version          | next version
 |:------:|:------------------|-----------------:|-------------------------:|---------------------------:
