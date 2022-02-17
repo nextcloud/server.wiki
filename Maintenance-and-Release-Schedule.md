@@ -23,11 +23,11 @@ For more details about the planning check out the [documentation page](https://d
 _______
 | Cycle | Dates | Special info
 |:---------|:------------------------|:---------------|
-| Beta 1   | 2022-02-17              | feature freeze |
-| Beta 2   | 2022-02-24              |                |
-| Beta 3   | 2022-03-03              |                |
-| Beta 4   | 2022-03-10              |                |
-| RC 1     | 2022-03-17              | string freeze  |
-| RC 2     | 2022-03-24              |                |
-| Final     | 2022-03-29             |                |
+| Beta 1   | delayed, tbd            | feature freeze |
+| Beta 2   | delayed, tbd            |                |
+| Beta 3   | delayed, tbd            |                |
+| Beta 4   | delayed, tbd            |                |
+| RC 1     | delayed, tbd            | string freeze  |
+| RC 2     | delayed, tbd            |                |
+| Final    | delayed, tbd            |                |
 
