@@ -19,15 +19,13 @@
 For more details about the planning check out the [documentation page](https://docs.nextcloud.com/server/stable/admin_manual/release_schedule.html).
 
 ## Nextcloud 24
-
 _______
 | Cycle | Dates | Special info
 |:---------|:------------------------|:---------------|
-| Beta 1   | delayed, tbd            | feature freeze |
-| Beta 2   | delayed, tbd            |                |
-| Beta 3   | delayed, tbd            |                |
-| Beta 4   | delayed, tbd            |                |
-| RC 1     | delayed, tbd            | string freeze  |
-| RC 2     | delayed, tbd            |                |
-| Final    | delayed, tbd            |                |
-
+| Beta 1   | 2022-03-17              | feature freeze |
+| Beta 2   | 2022-03-24              |                |
+| Beta 3   | 2022-03-31              |                |
+| Beta 4   | 2022-04-07              |                |
+| RC 1     | 2022-04-14              | string freeze  |
+| RC 2     | 2022-04-21              |                |
+| Final    | 2022-04-26              |                |
