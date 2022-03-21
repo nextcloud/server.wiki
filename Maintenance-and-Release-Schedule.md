@@ -22,10 +22,9 @@ For more details about the planning check out the [documentation page](https://d
 _______
 | Cycle | Dates | Special info
 |:---------|:------------------------|:---------------|
-| Beta 1   | 2022-03-17              | feature freeze |
-| Beta 2   | 2022-03-24              |                |
-| Beta 3   | 2022-03-31              |                |
-| Beta 4   | 2022-04-07              |                |
+| Beta 1   | 2022-03-24              | feature freeze |
+| Beta 2   | 2022-03-31              |                |
+| Beta 3   | 2022-04-07              |                |
 | RC 1     | 2022-04-14              | string freeze  |
 | RC 2     | 2022-04-21              |                |
 | Final    | 2022-04-26              |                |
