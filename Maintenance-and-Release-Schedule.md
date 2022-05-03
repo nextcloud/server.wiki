@@ -1,5 +1,6 @@
 |        | release date      | end of life      | current version          | next version
 |:------:|:------------------|-----------------:|-------------------------:|---------------------------:
+| **24** | 2022-05-03        | 2023-05          | **24.0.0** (2022-05-03)  | 24.0.1 (2022-05-19)
 | **23** | 2021-11-30        | 2022-12          | **23.0.4** (2022-04-21)  | 23.0.5 (2022-05-19)
 | **22** | 2021-07-06        | 2022-07          | **22.2.7** (2022-04-21)  | 22.2.8 (2022-05-19)
 | **21** | 2021-02-22        | 2022-02          | 21.0.9 (2022-02-15)      | **End of Life**
@@ -18,14 +19,6 @@
  
 For more details about the planning check out the [documentation page](https://docs.nextcloud.com/server/stable/admin_manual/release_schedule.html).
 
-## Nextcloud 24
-_______
-| Cycle | Dates | Special info
-|:---------|:------------------------|:---------------|
-| Beta 1   | 2022-03-24              | feature freeze |
-| Beta 2   | 2022-03-31              |                |
-| Beta 3   | 2022-04-07              |                |
-| RC 1     | 2022-04-14              | string freeze  |
-| RC 2     | 2022-04-22              |                |
-| RC 3     | 2022-04-28              |                |
-| Final    | 2022-05-03              |                |
+## Nextcloud 25
+
+tba
