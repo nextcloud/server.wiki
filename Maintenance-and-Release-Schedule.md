@@ -20,5 +20,13 @@
 For more details about the planning check out the [documentation page](https://docs.nextcloud.com/server/stable/admin_manual/release_schedule.html).
 
 ## Nextcloud 25
-
 tba
+| Cycle | Dates | Special info
+|:---------|:------------------------|:---------------|
+| Beta 1   |                         | feature freeze |
+| Beta 2   |                         |                |
+| Beta 3   |                         |                |
+| RC 1     |                         | string freeze  |
+| RC 2     |                         |                |
+| RC 3     |                         |                |
+| Final    | mid/end Sept            |                |
