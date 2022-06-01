@@ -40,7 +40,7 @@ Check list for a release (copy it to a ticket and then tick of the checkboxes):
 
 * [ ] fetch latest updater server version for customer updater server
 * [ ] build and upload enterprise version
-* [ ] update customer updater server with enterprise version
+* [ ] update customer updater server with enterprise version
 
 # Post processing (non-coding)
 
@@ -53,12 +53,13 @@ Check list for a release (copy it to a ticket and then tick of the checkboxes):
 * [ ] check wikipedia pages for release information - update pages if necessary
 * [ ] check wikimedia content for outdated media e.g. screenshots
 * [ ] update documentation [min and max EOL versions config](https://github.com/nextcloud/documentation/blob/master/conf.py#L39-L40)
-* [ ] update dependabot supported [stable branch configs](https://github.com/nextcloud/server/blob/master/.github/dependabot.yml)
+* [ ] update dependabot supported for server [stable branch configs](https://github.com/nextcloud/server/blob/master/.github/dependabot.yml)
+* [ ] update dependabot supported for 3rdparty [stable branch configs](https://github.com/nextcloud/3rdparty/blob/master/.github/dependabot.yml)
 * [ ] schedule a retrospective if applicable
 
 # Post processing (major version)
 
-* [ ] update app store releases (see [documentation](https://nextcloudappstore.readthedocs.io/en/latest/prodinstall.html#sync-nextcloud-releases-from-github))
+* [ ] update app store releases (see [documentation](https://nextcloudappstore.readthedocs.io/en/latest/prodinstall.html#sync-nextcloud-releases-from-github))
 * [ ] on minimum PHP version bump: update installer script on download server (see [repo](https://github.com/nextcloud/web-installer))
 * [ ] on stable channel creation: update translation sync containers with new stable channels (translations & translations-app container)
 * [ ] on stable channel creation: update config-convert repo and translations-documentation-sync container
