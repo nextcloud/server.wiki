@@ -32,6 +32,7 @@ Check list for a release (copy it to a ticket and then tick of the checkboxes):
 
 ## T
 
+* [ ] create releases from tags [on the server repo](https://github.com/nextcloud/server/tags)
 * [ ] publish blog posts
 * [ ] send newsletter
 * [ ] post on social media
