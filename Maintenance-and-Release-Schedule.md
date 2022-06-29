@@ -23,7 +23,7 @@ For more details about the planning check out the [documentation page](https://d
 
 |            | Date          | Info                                                     
 |:-----------|:--------------|:-----------------------------------------------------------------
-| **Beta 1** | 2022-08-11    | feature stabilization, base version for performance optimization 
+| **Beta 1** | 2022-08-11    | feature freeze, base version for performance optimization 
 | **Beta 2** | 2022-08-18    | 
 | **Beta 3** | 2022-08-25    | 
 | **Beta 4** | 2022-09-01    | 
