@@ -27,7 +27,7 @@ For more details about the planning check out the [documentation page](https://d
 | **Beta 2** | 2022-08-18    | 
 | **Beta 3** | 2022-08-25    | 
 | **Beta 4** | 2022-09-01    | 
-| **RC 1**   | 2022-09-08    | string freeze
+| **RC 1**   | 2022-09-08    | string freeze, base for screenshots for launch marketing
 | **RC 2**   | 2022-09-15    | 
 | **RC 3**   | 2022-09-22    | 
 | **Final**  | 2022-10-01    | 
