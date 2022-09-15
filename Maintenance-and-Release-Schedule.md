@@ -33,4 +33,5 @@ For more details about the planning check out the [documentation page](https://d
 | **RC 1**   | 2022-09-22    | string freeze
 | **RC 2**   | 2022-09-29    | 
 | **RC 3**   | 2022-10-06    | 
+| **RC 4**   | 2022-10-13    | optional: if needed
 | **Final**  | 2022-10-18    | 
