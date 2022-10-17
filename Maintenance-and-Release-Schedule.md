@@ -34,4 +34,4 @@ For more details about the planning check out the [documentation page](https://d
 | **RC 2**   | 2022-09-29    | 
 | **RC 3**   | 2022-10-06    | 
 | **RC 4**   | 2022-10-13    | 
-| **Final**  | 2022-10-18    | 
+| **Final**  | 2022-10-19    | 
