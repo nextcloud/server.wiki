@@ -1,5 +1,6 @@
 |        | Release date      | End of life      | Current version          | Next version
 |:------:|:------------------|-----------------:|-------------------------:|---------------------------:
+| **25** | 2022-10-19        | 2023-10          | **25.0.0** (2022-10-19)  | 25.0.1 (2022-11-03)
 | **24** | 2022-05-03        | 2023-05          | **24.0.6** (2022-10-06)  | 24.0.7 (2022-11-03)
 | **23** | 2021-11-30        | 2022-12          | **23.0.10** (2022-10-06)  | 23.0.11 (2022-11-03)
 | **22** | 2021-07-06        | 2022-07          | 22.2.10 (2022-07-18)     | **End of Life**
@@ -19,8 +20,12 @@
  
 For more details about the planning check out the [documentation page](https://docs.nextcloud.com/server/stable/admin_manual/release_schedule.html).
 
-## Nextcloud 25
+## Nextcloud 26
 
+tba.
+
+
+<!--
 |            | Date          | Info                                                     
 |:-----------|:--------------|:-----------------------------------------------------------------
 | **Beta 1** | 2022-08-11    | feature freeze, base version for performance optimization 
@@ -35,3 +40,5 @@ For more details about the planning check out the [documentation page](https://d
 | **RC 3**   | 2022-10-06    | 
 | **RC 4**   | 2022-10-13    | 
 | **Final**  | 2022-10-19    | 
+
+-->
