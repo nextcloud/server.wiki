@@ -20,25 +20,15 @@
  
 For more details about the planning check out the [documentation page](https://docs.nextcloud.com/server/stable/admin_manual/release_schedule.html).
 
-## Nextcloud 26
+## Nextcloud 26 (DRAFT)
 
-tba.
-
-
-<!--
 |            | Date          | Info                                                     
 |:-----------|:--------------|:-----------------------------------------------------------------
-| **Beta 1** | 2022-08-11    | feature freeze, base version for performance optimization 
-| **Beta 2** | 2022-08-18    | 
-| **Beta 3** | 2022-08-25    | 
-| **Beta 4** | 2022-09-01    | base for screenshots for launch marketing
-| **Beta 5** | 2022-09-08    | 
-| **Beta 6** | 2022-09-09    | 
-| **Beta 7** | 2022-09-15    | 
-| **RC 1**   | 2022-09-22    | string freeze
-| **RC 2**   | 2022-09-29    | 
-| **RC 3**   | 2022-10-06    | 
-| **RC 4**   | 2022-10-13    | 
-| **Final**  | 2022-10-19    | 
-
--->
+| **Beta 1** | 2023-01-29    | core feature freeze, base version for performance optimization 
+| **Beta 2** | 2023-02-05    | 
+| **Beta 3** | 2023-02-12    | 
+| **Beta 4** | 2023-02-19    | 
+| **RC 1**   | 2023-02-26    | string freeze, base for screenshots for launch marketing
+| **RC 2**   | 2023-03-02    | 
+| **RC 3**   | 2023-03-09    | 
+| **Final**  | 2023-03-14    | 
