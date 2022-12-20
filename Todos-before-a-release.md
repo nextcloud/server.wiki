@@ -12,6 +12,8 @@ Check list for a release (copy it to a ticket and then tick of the checkboxes):
 * [ ] ask in the forums for help (use the [changelog generator script](https://github.com/nextcloud/github_helper#changelog-generator))
 * [ ] prepare "What's new" server - [Example](https://github.com/nextcloud/changelog_server/pull/5)
 * [ ] First RC of a major: enable daily build of the stable channel on the builder VM.
+* [ ] add daily update path to client_updater
+* [ ] Update the Nextcloud database fields description spreadsheet (ping all "php" team leads to review/update https://cloud.nextcloud.com/f/5866090) 
 
 # Release (~1 day before the planned release)
 
@@ -35,6 +37,7 @@ Check list for a release (copy it to a ticket and then tick of the checkboxes):
 
 * [ ] create releases from tags [on the server repo](https://github.com/nextcloud/server/tags)
 * [ ] publish blog posts
+* [ ] send https://cloud.nextcloud.com/f/5866090 to Marketing to update website
 * [ ] send newsletter
 * [ ] post on social media
 * [ ] re-edit the release forum post to look good when pinned on top
