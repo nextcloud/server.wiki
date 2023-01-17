@@ -22,6 +22,7 @@ Check list for a release (copy it to a ticket and then tick of the checkboxes):
 * [ ] update version number on website (in `strings.php`)
 * [ ] create the final packages
 * [ ] upload the final packages to `/server/prereleases` folder of the download server
+* [ ] provide the changelogs to Marketing person on duty (use the [changelog generator script](https://github.com/nextcloud/github_helper#changelog-generator))
 
 ## T - 30 minutes
 
