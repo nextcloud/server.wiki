@@ -4,7 +4,6 @@ Check list for a release (copy it to a ticket and then tick of the checkboxes):
 # RC phase (up to one week before the release date)
 
 * [ ] get all the pending backports merged to the stable branches ([check the milestones accross the organisation](https://github.com/issues?utf8=✓&q=is%3Aopen+user%3Anextcloud+archived%3Afalse+milestone%3A%22Nextcloud+13.0.2%22+))
-* [ ] sent customer newsletter with security and release date information
 * [ ] create the RC packages
 * [ ] upload the RC packages to the `/server/prereleases` folder of the download server
 * [ ] update the beta channel of the [updater_server](https://github.com/nextcloud/updater_server)
@@ -14,34 +13,32 @@ Check list for a release (copy it to a ticket and then tick of the checkboxes):
 * [ ] First RC of a major: enable daily build of the stable channel on the builder VM.
 * [ ] add daily update path to client_updater
 * [ ] Update the Nextcloud database fields description spreadsheet (ping all "php" team leads to review/update https://cloud.nextcloud.com/f/5866090) 
+* [ ] **marketing** sent customer newsletter with security and release date information
 
 # Release (~1 day before the planned release)
 
-* [ ] prepare blog post, newsletter, social media messages (check the changelog for interesting features/fixes and possible screenshots)
-* [ ] update the changelog on the website (use the [changelog generator script](https://github.com/nextcloud/github_helper#changelog-generator))
-* [ ] update version number on website (in `strings.php`)
 * [ ] create the final packages
 * [ ] upload the final packages to `/server/prereleases` folder of the download server
 * [ ] provide the changelogs to Marketing person on duty (use the [changelog generator script](https://github.com/nextcloud/github_helper#changelog-generator))
+* [ ] **marketing** update the changelog on the website (use the [changelog generator script](https://github.com/nextcloud/github_helper#changelog-generator))
+* [ ] **marketing** prepare blog post, newsletter, social media messages (check the changelog for interesting features/fixes and possible screenshots)
 
 ## T - 30 minutes
 
 * [ ] copy the final packages to `/server/releases` folder of the download server
 * [ ] update the stable channel of the [updater_server](https://github.com/nextcloud/updater_server)
 * [ ] test the updater_server on the internal URL (`https://updates.nextcloud.com/internal_updater_server/`)
-* [ ] merge the website PR
-* [ ] deploy the website PR (maybe update caches)
 * [ ] update [wiki page](https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule)
 * [ ] merge `master` of updater_server to `production` ([oepn PR here](https://github.com/nextcloud/updater_server/compare/production...master?expand=1))
 
 ## T
 
 * [ ] create releases from tags [on the server repo](https://github.com/nextcloud/server/tags)
-* [ ] publish blog posts
 * [ ] send https://cloud.nextcloud.com/f/5866090 to Marketing to update website
-* [ ] send newsletter
-* [ ] post on social media
-* [ ] re-edit the release forum post to look good when pinned on top
+* [ ] **marketing** send newsletter
+* [ ] **marketing** publish blog posts
+* [ ] **marketing** post on social media
+* [ ] **marketing** re-edit the release forum post to look good when pinned on top
 
 # Enterprise version
 
@@ -55,7 +52,6 @@ Check list for a release (copy it to a ticket and then tick of the checkboxes):
 * [ ] update user content proxy of app store (see https://github.com/nextcloud/usercontent.apps.nextcloud.com)
 * [ ] update security scanner
 * [ ] update owncloud-migration config on update server
-* [ ] update install page on website
 * [ ] update portal.nextcloud.com with newest enterprise release link
 * [ ] check wikipedia pages for release information - update pages if necessary
 * [ ] check wikimedia content for outdated media e.g. screenshots
