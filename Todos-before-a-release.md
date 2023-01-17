@@ -38,7 +38,7 @@ Check list for a release (copy it to a ticket and then tick of the checkboxes):
 * [ ] **marketing** send newsletter
 * [ ] **marketing** publish blog posts
 * [ ] **marketing** post on social media
-* [ ] **marketing** re-edit the release forum post to look good when pinned on top
+* [ ] **marketing** re-edit the release forum post to look good when pinned on top (major release only)
 
 # Enterprise version
 
