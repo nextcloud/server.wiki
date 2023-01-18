@@ -14,6 +14,7 @@ Check list for a release (copy it to a ticket and then tick of the checkboxes):
 * [ ] add daily update path to client_updater
 * [ ] Update the Nextcloud database fields description spreadsheet (ping all "php" team leads to review/update https://cloud.nextcloud.com/f/5866090) 
 * [ ] **marketing** sent customer newsletter with security and release date information
+* [ ] **marketing** prepare social media messages for the release next week for translation (deadline Wednesday 16:00 Berlin time)
 
 # Release (~1 day before the planned release)
 
