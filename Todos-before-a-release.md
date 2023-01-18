@@ -15,6 +15,7 @@ Check list for a release (copy it to a ticket and then tick of the checkboxes):
 * [ ] Update the Nextcloud database fields description spreadsheet (ping all "php" team leads to review/update https://cloud.nextcloud.com/f/5866090) 
 * [ ] **marketing** sent customer newsletter with security and release date information
 * [ ] **marketing** prepare social media messages for the release next week for translation (deadline Wednesday 16:00 Berlin time)
+* [ ] **sysadmin** deploy on productive instance
 
 # Release (~1 day before the planned release)
 
@@ -23,6 +24,7 @@ Check list for a release (copy it to a ticket and then tick of the checkboxes):
 * [ ] provide the changelogs to Marketing person on duty (use the [changelog generator script](https://github.com/nextcloud/github_helper#changelog-generator))
 * [ ] **marketing** update the changelog on the website (use the [changelog generator script](https://github.com/nextcloud/github_helper#changelog-generator))
 * [ ] **marketing** prepare blog post, newsletter, social media messages (check the changelog for interesting features/fixes and possible screenshots)
+* [ ] **sysadmin** deploy on productive instance
 
 ## T - 30 minutes
 
