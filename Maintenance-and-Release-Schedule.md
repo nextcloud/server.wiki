@@ -24,11 +24,12 @@ For more details about the planning check out the [documentation page](https://d
 
 |            | Date          | Info                                                     
 |:-----------|:--------------|:-----------------------------------------------------------------
-| **Beta 1** | 2023-01-26    | core feature freeze, base version for performance optimization 
-| **Beta 2** | 2023-02-02    | 
+| **Beta 1** | 2023-01-26    | 
+| **Beta 2** | 2023-02-02    | core feature freeze, base version for performance optimization 
 | **Beta 3** | 2023-02-09    | 
 | **Beta 4** | 2023-02-16    | 
-| **RC 1**   | 2023-02-23    | string freeze, base for screenshots for launch marketing
-| **RC 2**   | 2023-03-02    | 
-| **RC 3**   | 2023-03-09    | 
-| **Final**  | 2023-03-14    | 
+| **Beta 5** | 2023-02-23    | string freeze, base for screenshots for launch marketing
+| **RC 1**   | 2023-03-02    | 
+| **RC 2**   | 2023-03-09    | 
+| **RC 3**   | 2023-03-14    | 
+| **Final**  | 2023-03-21    | 
