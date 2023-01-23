@@ -31,5 +31,5 @@ For more details about the planning check out the [documentation page](https://d
 | **Beta 5** | 2023-02-23    | string freeze, base for screenshots for launch marketing
 | **RC 1**   | 2023-03-02    | 
 | **RC 2**   | 2023-03-09    | 
-| **RC 3**   | 2023-03-14    | 
+| **RC 3**   | 2023-03-16    | 
 | **Final**  | 2023-03-21    | 
