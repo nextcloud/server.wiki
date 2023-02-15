@@ -1,6 +1,9 @@
 Check list for a release (copy it to a ticket and then tick of the checkboxes):
 
 ```
+# Beta phase (major releases)
+* [ ] add app store release (https://apps.nextcloud.com/admin/core/nextcloudrelease/add/)
+
 # RC phase (up to one week before the release date)
 
 * [ ] get all the pending backports merged to the stable branches ([check the milestones accross the organisation](https://github.com/issues?utf8=✓&q=is%3Aopen+user%3Anextcloud+archived%3Afalse+milestone%3A%22Nextcloud+13.0.2%22+))
@@ -66,7 +69,6 @@ Check list for a release (copy it to a ticket and then tick of the checkboxes):
 
 # Post processing (major version)
 
-* [ ] update app store releases (see [documentation](https://nextcloudappstore.readthedocs.io/en/latest/prodinstall.html#sync-nextcloud-releases-from-github))
 * [ ] on minimum PHP version bump: update installer script on download server (see [repo](https://github.com/nextcloud/web-installer))
 * [ ] on stable channel creation: update translation sync containers with new stable channels (translations & translations-app container)
 * [ ] on stable channel creation: update config-convert repo and translations-documentation-sync container
