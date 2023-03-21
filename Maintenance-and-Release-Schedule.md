@@ -1,5 +1,6 @@
 | Version code | Version name | Release date      | End of life      | Current version          | Next version
 |:------------:|:------------:|:------------------|-----------------:|-------------------------:|-----------------------:
+| **26**       | Hub 4        | 2023-03-21        | 2024-03          | **26.0.0** (2023-03-21)  | 26.0.1 (2023-04-20)
 | **25**       | Hub 3        | 2022-10-19        | 2023-10          | **25.0.4** (2023-02-23)  | 25.0.5 (2023-03-23)
 | **24**       | Hub 2        | 2022-05-03        | 2023-05          | **24.0.10** (2023-02-23)  | 24.0.11 (2023-03-23)
 | **23**       | Hub 2        | 2021-11-30        | 2022-12          | 23.0.12 (2022-12-08)     | **End of Life**
@@ -20,6 +21,12 @@
  
 For more details about the planning check out the [documentation page](https://docs.nextcloud.com/server/stable/admin_manual/release_schedule.html).
 
+## Nextcloud 27
+
+tba.
+
+<!--
+
 ## Nextcloud 26
 
 |            | Date          | Info                                                     
@@ -33,3 +40,5 @@ For more details about the planning check out the [documentation page](https://d
 | **RC 2**   | 2023-03-09    | 
 | **RC 3**   | 2023-03-16    | 
 | **Final**  | 2023-03-21    | 
+
+-->
