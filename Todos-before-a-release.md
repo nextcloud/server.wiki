@@ -26,7 +26,7 @@ Check list for a release (copy it to a ticket and then tick of the checkboxes):
 
 * [ ] create the final packages using the release script (see README of release script)
 * [ ] upload the final packages to `/server/prereleases` folder of the download server
-* [ ] provide the changelogs to Marketing person on duty (use the [changelog generator script](https://github.com/nextcloud/github_helper#changelog-generator))
+* [ ] (maintenance only) provide the changelogs to Marketing person on duty (use the [changelog generator script](https://github.com/nextcloud/github_helper#changelog-generator))
 * [ ] **marketing** update the changelog on the website (use the [changelog generator script](https://github.com/nextcloud/github_helper#changelog-generator))
 * [ ] **marketing** prepare blog post, newsletter, social media messages (check the changelog for interesting features/fixes and possible screenshots)
 * [ ] **sysadmin** deploy on productive instance
