@@ -23,11 +23,16 @@ For more details about the planning check out the [documentation page](https://d
 
 ## Nextcloud 27
 
-tba.
+WIP
+
+|            | Date          | Info                                                     
+|:-----------|:--------------|:-----------------------------------------------------------------
+| **Beta 1** | 2023-05-04    | core feature freeze
+| **Beta 2** | tba           | tba
+| **RC 1**   | tba           | tba
+| **Final**  | tba           | tba
 
 <!--
-
-## Nextcloud 26
 
 |            | Date          | Info                                                     
 |:-----------|:--------------|:-----------------------------------------------------------------
