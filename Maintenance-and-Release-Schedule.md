@@ -17,8 +17,8 @@ WIP
 |:-----------|:--------------|:-----------------------------------------------------------------
 | **Beta 1** | 2023-05-04    | core feature freeze
 | **RC 1**   | 2023-05-17    | string freeze, base for screenshots for launch marketing
-| **RC 2**   | tba           | tba
-| **Final**  | tba           | tba
+| **RC 2**   | 2023-05-25    | 
+| **Final**  | tba           | 
 
 <!--
 
