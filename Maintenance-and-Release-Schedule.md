@@ -11,8 +11,6 @@ For more details about the planning check out the [documentation page](https://d
 
 ## Nextcloud 27
 
-WIP
-
 |            | Date          | Info                                                     
 |:-----------|:--------------|:-----------------------------------------------------------------
 | **Beta 1** | 2023-05-04    | core feature freeze
