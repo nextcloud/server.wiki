@@ -14,6 +14,7 @@ For more details about the planning check out the [documentation page](https://d
 |            | Date          | Info                                                     
 |:-----------|:--------------|:-----------------------------------------------------------------
 | **Beta 1** | 2023-05-04    | core feature freeze
+| **Beta 2** | 2023-05-11    | 
 | **RC 1**   | 2023-05-17    | string freeze, base for screenshots for launch marketing
 | **RC 2**   | 2023-05-25    | 
 | **Final**  | tba           | 
