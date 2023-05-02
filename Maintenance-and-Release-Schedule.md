@@ -19,7 +19,7 @@ For more details about the planning check out the [documentation page](https://d
 | **RC 2**   | 2023-05-25    | 
 | **RC 3**   | 2023-06-01    | 
 | **RC 4**   | 2023-06-08    | 
-| **Final**  | tba           | 
+| **Final**  | 2023-06-13    | 
 
 <!--
 
