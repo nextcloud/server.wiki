@@ -1,4 +1,4 @@
-## Currently supported versions
+## Currently maintained versions
 
 | Version code | Version name | Release date      | End of life      | Current version          | Next version
 |:------------:|:------------:|:------------------|-----------------:|-------------------------:|-----------------------:
