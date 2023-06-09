@@ -4,22 +4,15 @@
 |:------------:|:------------:|:------------------|-----------------:|-------------------------:|-----------------------:
 | **26**       | Hub 4        | 2023-03-21        | 2024-03          | **26.0.2** (2023-05-25)  | 26.0.3 (2023-06-22)
 | **25**       | Hub 3        | 2022-10-19        | 2023-10          | **25.0.7** (2023-05-25)  | 25.0.8 (2023-06-22)
+| **27**       | Hub 4        | 2023-06-13        | 2024-06          | **27.0.0** (2023-06-13)  | 27.0.1 (2023-07-20)
 
 Older version have reached their **End of Life** and do not receive any updates anymore.
  
 For more details about the planning check out the [documentation page](https://docs.nextcloud.com/server/stable/admin_manual/release_schedule.html).
 
-## Nextcloud 27
+## Nextcloud 28
 
-|Phase       | Date          | Info                                                     
-|:-----------|:--------------|:-----------------------------------------------------------------
-| **Beta 1** | 2023-05-04    | core feature freeze
-| **Beta 2** | 2023-05-12    | 
-| **RC 1**   | 2023-05-17    | string freeze, base for screenshots for launch marketing
-| **RC 2**   | 2023-05-25    | 
-| **RC 3**   | 2023-06-01    | 
-| **RC 4**   | 2023-06-09    | 
-| **Final**  | 2023-06-13    | 
+To be determined
 
 <!--
 
