@@ -10,28 +10,21 @@ Older version have reached their **End of Life** and do not receive any updates 
  
 For more details about the planning check out the [documentation page](https://docs.nextcloud.com/server/stable/admin_manual/release_schedule.html).
 
-## Nextcloud 28
 
-To be determined
-
-<!--
+## Nextcloud 27.1
 
 |            | Date          | Info                                                     
 |:-----------|:--------------|:-----------------------------------------------------------------
-| **Beta 1** | 2023-01-26    | 
-| **Beta 2** | 2023-02-02    | core feature freeze, base version for performance optimization 
-| **Beta 3** | 2023-02-09    | 
-| **Beta 4** | 2023-02-16    | 
-| **Beta 5** | 2023-02-24    | string freeze, base for screenshots for launch marketing
-| **RC 1**   | 2023-03-02    | 
-| **RC 2**   | 2023-03-09    | 
-| **RC 3**   | 2023-03-16    | 
-| **Final**  | 2023-03-21    | 
+| **Beta 1** | 2023-08-10    | feature freeze, base for screenshots for launch marketing
+| **Beta 2** | 2023-08-17    | 
+| **Beta 3** | 2023-08-24    | 
+| **RC 1**   | 2023-08-31    | string freeze
+| **RC 2**   | 2023-09-07    | 
+| **RC 3**   | 2023-09-14    | 
+| **Final**  | 2023-09-16    | 
 
--->
 
 ## EOL Versions
-
 
 | Version code | Version name | Release date      | End of life      | Current version          | Next version
 |:------------:|:------------:|:------------------|-----------------:|-------------------------:|-----------------------:
