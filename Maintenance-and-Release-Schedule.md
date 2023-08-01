@@ -20,7 +20,7 @@ For more details about the planning check out the [documentation page](https://d
 | **Beta 3** | 2023-08-24    | 
 | **RC 1**   | 2023-08-31    | string freeze
 | **RC 2**   | 2023-09-07    | 
-| **RC 3**   | 2023-09-14    | 
+| **RC 3**   | 2023-09-14    | _optional_
 | **Final**  | 2023-09-16    | 
 
 
