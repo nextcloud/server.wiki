@@ -54,6 +54,7 @@ Check list for a release (copy it to a ticket and then tick of the checkboxes):
 * [ ] fetch latest updater server version for customer updater server
 * [ ] build and upload enterprise version
 * [ ] update customer updater server with enterprise version
+* [ ] for old releases: update the [changelogs on the portal](https://github.com/nextcloud-gmbh/portal.nextcloud.com/tree/main/content/Changelogs)
 
 # Post processing (non-coding)
 
