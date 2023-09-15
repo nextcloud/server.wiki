@@ -13,7 +13,7 @@ Check list for a release (copy it to a ticket and then tick of the checkboxes):
 * [ ] create the RC packages using the release script (see README of release script)
 * [ ] upload the RC packages to the `/server/prereleases` folder of the download server
 * [ ] update the beta channel of the [updater_server](https://github.com/nextcloud/updater_server)
-* [ ] test the updater_server on the internal URL (`https://updates.nextcloud.com/internal_updater_server/`)
+* [ ] test the updater_server on the internal updater server
 * [ ] check that the enterprise patches apply properly (see release script repo)
 * [ ] create releases from tags [on the server repo](https://github.com/nextcloud/server/tags). Tick "Set as a pre-release"!
 * [ ] ask in the forums for help (use the [changelog generator script](https://github.com/nextcloud/github_helper#changelog-generator))
@@ -39,7 +39,7 @@ Check list for a release (copy it to a ticket and then tick of the checkboxes):
 
 * [ ] copy the final packages to `/server/releases` folder of the download server
 * [ ] update the stable channel of the [updater_server](https://github.com/nextcloud/updater_server)
-* [ ] test the updater_server on the internal URL (`https://updates.nextcloud.com/internal_updater_server/`)
+* [ ] test the updater_server on the internal updater server 
 * [ ] update [wiki page](https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule), next maintenance roughly 4 weeks later (be considerate of holidays, vacation, etc)
 * [ ] merge `master` of updater_server to `production` ([oepn PR here](https://github.com/nextcloud/updater_server/compare/production...master?expand=1))
 
