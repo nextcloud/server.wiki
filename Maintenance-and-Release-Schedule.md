@@ -2,27 +2,22 @@
 
 | Version code | Version name | Release date      | End of life      | Current version          | Next version
 |:------------:|:------------:|:------------------|-----------------:|-------------------------:|-------------------------:
-| **27**       | Hub 5        | 2023-06-13        | 2024-06          | **27.0.2**  (2023-08-10) | **27.1.0**  (2023-09-16)
+| **27**       | Hub 5        | 2023-06-13        | 2024-06          | **27.1.0**  (2023-09-16) | **27.1.1**  (2023-10-12)
 | **26**       | Hub 4        | 2023-03-21        | 2024-03          | **26.0.6**  (2023-09-14) | **26.0.7**  (2023-10-12)
 | **25**       | Hub 3        | 2022-10-19        | 2023-10          | **25.0.11** (2023-09-14) | **25.0.12** (2023-10-12)
 
-<!--
-| Version code | Version name | Release date      | End of life      | Current version          | Next version
-|:------------:|:------------:|:------------------|-----------------:|-------------------------:|-------------------------:
-| **27**       | Hub 6*       | 2023-06-13        | 2024-06          | **27.1.0**  (2023-09-16) | **27.1.1**  (2023-10-12)
-| **26**       | Hub 4        | 2023-03-21        | 2024-03          | **26.0.6**  (2023-09-14) | **26.0.7**  (2023-10-12)
-| **25**       | Hub 3        | 2022-10-19        | 2023-10          | **25.0.11** (2023-09-14) | **25.0.12** (2023-10-12)
-
-* *Note*: Hub 6 (27.1.x) is the successor to Hub 5 (27.0.x) 
--->
+* *Note*: Hub 6 (27.1.x) is the successor to Hub 5 (27.0.x)
 
 Older version have reached their **End of Life** and do not receive any updates anymore.
  
 For more details about the planning check out the [documentation page](https://docs.nextcloud.com/server/stable/admin_manual/release_schedule.html).
 
 
-## Nextcloud 27.1
+## Nextcloud 28
 
+TBA
+
+<!--
 |            | Date          | Info                                                     
 |:-----------|:--------------|:-----------------------------------------------------------------
 | **Beta 1** | 2023-08-10    | feature freeze, base for screenshots for launch marketing
@@ -33,7 +28,7 @@ For more details about the planning check out the [documentation page](https://d
 | **RC 3**   | 2023-09-12    |
 | **RC 4**   | 2023-09-14    |
 | **Final**  | 2023-09-16    | 
-
+-->
 
 ## EOL Versions
 
