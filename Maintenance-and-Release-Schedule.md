@@ -14,8 +14,6 @@ For more details about the planning check out the [documentation page](https://d
 
 ## Nextcloud 28
 
-*DRAFT - in discussion*
-
 |            | Date          | Info                                                     
 |:-----------|:--------------|:-----------------------------------------------------------------
 | **Beta 1** | 2023-11-02    | 
