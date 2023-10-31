@@ -5,7 +5,7 @@
 | **27**       | Hub 6        | 2023-06-13        | 2024-06          | **27.1.3**  (2023-10-26) | **27.1.4**  (2023-11-23)
 | **26**       | Hub 4        | 2023-03-21        | 2024-03          | **26.0.8**  (2023-10-26) | **26.0.9**  (2023-11-23)
 
-* *Note*: Hub 6 (27.1.x) is the successor to Hub 5 (27.0.x)
+:information_source: : Hub 6 (27.1.x) is the successor to Hub 5 (27.0.x)
 
 Older version have reached their **End of Life** and do not receive any updates anymore.
  
