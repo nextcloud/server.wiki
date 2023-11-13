@@ -18,7 +18,8 @@ For more details about the planning check out the [documentation page](https://d
 |:-----------|:--------------|:-----------------------------------------------------------------
 | **Beta 1** | 2023-11-02    | 
 | **Beta 2** | 2023-11-09    | feature freeze, base for screenshots for launch marketing
-| **Beta 3** | 2023-11-16    | 
+| **Beta 3** | 2023-11-14    | 
+| **Beta 4** | 2023-11-16    | 
 | **RC 1**   | 2023-11-23    | string freeze
 | **RC 2**   | 2023-11-30    |
 | **RC 3**   | 2023-12-07    |
