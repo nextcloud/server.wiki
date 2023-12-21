@@ -15,7 +15,20 @@ For more details about the planning check out the [documentation page](https://d
 
 ## Nextcloud 29
 
-tbd
+|            | Date          | Info                                                     
+|:-----------|:--------------|:-----------------------------------------------------------------
+| **Beta 1** | 2023-02-22    | 
+| **Beta 2** | 2023-02-27    | feature freeze, base for screenshots for launch marketing
+| **Beta 3** | 2023-02-29    | 
+| **Beta 4** | 2023-02-05    | 
+| **Beta 5** | 2023-03-07    | 
+| **Beta 6** | 2023-03-12    | 
+| **Beta 7** | 2023-03-14    | 
+| **RC 1**   | 2023-03-21    | string freeze
+| **RC 2**   | 2023-03-28    | 
+| **RC 3**   | 2023-04-04    |
+| **RC 4**   | 2023-04-11    |
+| **Final**  | 2024-04-16    | 
 
 <!--
 |            | Date          | Info                                                     
