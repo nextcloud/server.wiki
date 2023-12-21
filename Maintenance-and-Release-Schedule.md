@@ -23,8 +23,8 @@ For more details about the planning check out the [documentation page](https://d
 | **Beta 4** | 2023-02-05    | 
 | **Beta 5** | 2023-03-07    | 
 | **Beta 6** | 2023-03-12    | 
-| **Beta 7** | 2023-03-14    | 
-| **RC 1**   | 2023-03-21    | string freeze
+| **Beta 7** | 2023-03-14    | string freeze
+| **RC 1**   | 2023-03-21    | 
 | **RC 2**   | 2023-03-28    | 
 | **RC 3**   | 2023-04-04    |
 | **RC 4**   | 2023-04-11    |
