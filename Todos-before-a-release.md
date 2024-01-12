@@ -82,4 +82,5 @@ Check list for a release (copy it to a ticket and then tick of the checkboxes):
 * [ ] on stable channel creation: change stable symlink on documentation to newest one
 * [ ] on stable channel creation/retirement: check the documentation build jobs for the current set of stable channels
 * [ ] schedule a retrospective if applicable
+* [ ] inform sysadmins to update demo instances
 ```
