@@ -21,7 +21,7 @@ For more details about the planning check out the [documentation page](https://d
 | **Alpha 2**  | 2024-02-27    | external API freeze (relevant changes for other teams and app devs)
 | **Alpha 3**  | 2024-02-29    | 
 | **Alpha 4**  | 2024-03-05    | 
-| **Beta 1**  | 2024-03-07    | feature freeze, base for screenshots for launch marketing
+| **Beta 1**  | 2024-03-07    | Feature freeze, base for screenshots for launch marketing
 | **Beta 2**  | 2024-03-12    | 
 | **Beta 3**  | 2024-03-14    | 
 | **Beta 4**  | 2024-03-19    | 
