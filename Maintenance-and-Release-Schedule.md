@@ -17,16 +17,16 @@ For more details about the planning check out the [documentation page](https://d
 
 |            | Date          | Info                                                     
 |:------------|:--------------|:-----------------------------------------------------------------
-| **Beta 1**  | 2024-02-22    | Initial build to ensure builds/packaging/deployment works
-| **Beta 2**  | 2024-02-27    | external API freeze (relevant changes for other teams and app devs)
-| **Beta 3**  | 2024-02-29    | 
-| **Beta 4**  | 2024-03-05    | 
-| **Beta 5**  | 2024-03-07    | feature freeze, base for screenshots for launch marketing
-| **Beta 6**  | 2024-03-12    | 
-| **Beta 7**  | 2024-03-14    | 
-| **Beta 8**  | 2024-03-19    | 
-| **Beta 9**  | 2024-03-21    | 
-| **Beta 10** | 2024-03-26    | 
+| **Alpha 1**  | 2024-02-22    | Initial build to ensure builds/packaging/deployment works
+| **Alpha 2**  | 2024-02-27    | external API freeze (relevant changes for other teams and app devs)
+| **Alpha 3**  | 2024-02-29    | 
+| **Alpha 4**  | 2024-03-05    | 
+| **Beta 1**  | 2024-03-07    | feature freeze, base for screenshots for launch marketing
+| **Beta 2**  | 2024-03-12    | 
+| **Beta 3**  | 2024-03-14    | 
+| **Beta 4**  | 2024-03-19    | 
+| **Beta 5**  | 2024-03-21    | 
+| **Beta 6**  | 2024-03-26    | 
 | **RC 1**    | 2024-03-28    | string freeze
 | **RC 2**    | 2024-04-04    |
 | **RC 3**    | 2024-04-11    |
