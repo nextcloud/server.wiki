@@ -27,7 +27,7 @@ For more details about the planning check out the [documentation page](https://d
 | **Beta 4**   | 2024-03-19    | 
 | **Beta 5**   | 2024-03-21    | 
 | **Beta 6**   | 2024-03-26    | 
-| **RC 1**     | 2024-03-28    | string freeze
+| **RC 1**     | 2024-03-28    | String freeze
 | **RC 2**     | 2024-04-04    |
 | **RC 3**     | 2024-04-11    |
 | **RC 4**     | 2024-04-18    | 
