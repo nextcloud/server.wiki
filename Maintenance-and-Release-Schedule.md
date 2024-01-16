@@ -18,7 +18,7 @@ For more details about the planning check out the [documentation page](https://d
 |            | Date          | Info                                                     
 |:------------|:--------------|:-----------------------------------------------------------------
 | **Alpha 1**  | 2024-02-22    | Initial build to ensure builds/packaging/deployment works
-| **Alpha 2**  | 2024-02-27    | external API freeze (relevant changes for other teams and app devs)
+| **Alpha 2**  | 2024-02-27    | External API freeze (relevant changes for other teams and app devs)
 | **Alpha 3**  | 2024-02-29    | 
 | **Alpha 4**  | 2024-03-05    | 
 | **Beta 1**  | 2024-03-07    | Feature freeze, base for screenshots for launch marketing
