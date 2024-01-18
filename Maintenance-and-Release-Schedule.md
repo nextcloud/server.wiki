@@ -18,7 +18,7 @@ For more details about the planning check out the [documentation page](https://d
 |              | Date          | Info                                                     
 |:-------------|:--------------|:-----------------------------------------------------------------
 | **Dailies**  | 2024-02-22    | Initial build to ensure builds/packaging/deployment works
-| **Dailies**  | 2024-02-27    | External API freeze (relevant changes for other teams and app devs)
+| **Dailies**  | 2024-02-27    | External API freeze (relevant changes for other teams and app devs, like OCP and ReST)
 | **Dailies**  | 2024-02-29    | 
 | **Dailies**  | 2024-03-05    | 
 | **Beta 1**   | 2024-03-07    | Feature freeze, base for screenshots for launch marketing
