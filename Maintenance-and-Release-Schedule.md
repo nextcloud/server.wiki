@@ -15,23 +15,23 @@ For more details about the planning check out the [documentation page](https://d
 
 ## Nextcloud 29
 
-|              | Date          | Info                                                     
-|:-------------|:--------------|:-----------------------------------------------------------------
-| **Dailies**  | 2024-02-22    | Initial build to ensure builds/packaging/deployment works
-| **Dailies**  | 2024-02-27    | External API freeze (relevant changes for other teams and app devs, like OCP and REST)
-| **Dailies**  | 2024-02-29    | 
-| **Dailies**  | 2024-03-05    | 
-| **Beta 1**   | 2024-03-07    | Feature freeze, base for screenshots for launch marketing
-| **Beta 2**   | 2024-03-12    | 
-| **Beta 3**   | 2024-03-14    | 
-| **Beta 4**   | 2024-03-19    | 
-| **Beta 5**   | 2024-03-21    | 
-| **Beta 6**   | 2024-03-26    | 
-| **RC 1**     | 2024-03-28    | String freeze
-| **RC 2**     | 2024-04-04    |
-| **RC 3**     | 2024-04-11    |
-| **RC 4**     | 2024-04-18    | 
-| **Final**    | 2024-04-24    | 
+|            | Date          | Info                                                     
+|:-----------|:--------------|:-----------------------------------------------------------------
+| **Daily**  | 2024-02-22    | Initial build to ensure builds/packaging/deployment works
+| **Daily**  | 2024-02-27    | External API freeze (relevant changes for other teams and app devs, like OCP and REST)
+| **Daily**  | 2024-02-29    | 
+| **Daily**  | 2024-03-05    | 
+| **Beta 1** | 2024-03-07    | Feature freeze, base for screenshots for launch marketing
+| **Beta 2** | 2024-03-12    | 
+| **Beta 3** | 2024-03-14    | 
+| **Beta 4** | 2024-03-19    | 
+| **Beta 5** | 2024-03-21    | 
+| **Beta 6** | 2024-03-26    | 
+| **RC 1**   | 2024-03-28    | String freeze
+| **RC 2**   | 2024-04-04    |
+| **RC 3**   | 2024-04-11    |
+| **RC 4**   | 2024-04-18    | 
+| **Final**  | 2024-04-24    | 
 
 <!--
 |            | Date          | Info                                                     
