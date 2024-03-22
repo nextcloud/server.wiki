@@ -18,6 +18,7 @@ Check list for a release (copy it to a ticket and then tick of the checkboxes):
 * [ ] create releases from tags [on the server repo](https://github.com/nextcloud/server/tags). Tick "Set as a pre-release"!
 * [ ] ask in the forums for help (use the [changelog generator script](https://github.com/nextcloud/github_helper#changelog-generator))
 * [ ] prepare "What's new" server - [Example](https://github.com/nextcloud/changelog_server/pull/5)
+* [ ] First RC of a major: branch-off the stableXX branch from the default branch (use the [brancher](https://github.com/nextcloud/github_helper/tree/master/brancher))
 * [ ] First RC of a major: enable daily build of the stable channel on the builder VM.
 * [ ] First RC of a major: add daily update path to client_updater
 * [ ] First RC of a major: Update the Nextcloud database fields description spreadsheet (ping all "php" team leads to review/update https://cloud.nextcloud.com/f/5866090)
