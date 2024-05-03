@@ -13,26 +13,26 @@ Older version have reached their **End of Life** and do not receive any updates 
 For more details about the planning check out the [documentation page](https://docs.nextcloud.com/server/stable/admin_manual/release_schedule.html).
 
 
-## Nextcloud 29
+## Nextcloud 30
 
 |            | Date          | Info                                                     
 |:-----------|:--------------|:-----------------------------------------------------------------
-| **Daily**  | 2024-02-22    | Initial build to ensure builds/packaging/deployment works
-| **Daily**  | 2024-02-27    | External API freeze (relevant changes for other teams and app devs, like OCP and REST)
-| **Daily**  | 2024-02-29    | 
-| **Daily**  | 2024-03-05    | 
-| **Beta 1** | 2024-03-07    | Feature freeze, base for screenshots for launch marketing
-| **Beta 2** | 2024-03-12    | 
-| **Beta 3** | 2024-03-14    | 
-| **Beta 4** | 2024-03-19    | 
-| **Beta 5** | 2024-03-21    | 
-| **Beta 6** | 2024-03-26    | 
-| **RC 1**   | 2024-03-28    | String freeze
-| **RC 2**   | 2024-04-04    |
-| **RC 3**   | 2024-04-08    |
-| **RC 4**   | 2024-04-11    | 
-| **RC 5**   | 2024-04-18    | 
-| **Final**  | 2024-04-24    | 
+| **Daily**  | 2024-07-11    | Initial build to ensure builds/packaging/deployment works
+| **Daily**  | 2024-07-16    | External API freeze (relevant changes for other teams and app devs, like OCP and REST)
+| **Daily**  | 2024-07-18    | 
+| **Daily**  | 2024-07-23    | 
+| **Beta 1** | 2024-07-25    | Feature freeze, base for screenshots for launch marketing
+| **Beta 2** | 2024-07-30    | 
+| **Beta 3** | 2024-08-01    | 
+| **Beta 4** | 2024-08-06    | 
+| **Beta 5** | 2024-08-08    | 
+| **Beta 6** | 2024-08-13    | 
+| **RC 1**   | 2024-08-15    | String freeze
+| **RC 2**   | 2024-08-22    | 
+| **RC 3**   | 2024-08-29    | 
+| **RC 4**   | 2024-09-05    | 
+| **RC 5**   | 2024-09-12    | 
+| **Final**  | 2024-09-14    | [Nextcloud Conference 2024](https://nextcloud.com/blog/nextcloud-conference-2024/)
 
 <!--
 |            | Date          | Info                                                     
