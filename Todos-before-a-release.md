@@ -25,6 +25,7 @@ Check list for a release (copy it to a ticket and then tick of the checkboxes):
 * [ ] **marketing** sent customer newsletter with security and release date information
 * [ ] **marketing** prepare social media messages for the release next week for translation (deadline Wednesday 16:00 Berlin time)
 * [ ] **sysadmin** deploy on productive instance
+* [ ] **sysadmin** test update of try.nextcloud.com, schedule update on release date (please ping sysadmins)
 
 # Release (~1 day before the planned release)
 
