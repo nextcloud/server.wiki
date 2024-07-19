@@ -6,8 +6,6 @@
 | **28**       | Hub 7        | 2023-12-12        | 2024-12          |  **28.0.8** (2024-07-18) |  **28.0.9** (2024-08-15)
 
 
-📣 Hub 6 (27.1.x) is the successor to Hub 5 (27.0.x)
-
 Older version have reached their **End of Life** and do not receive any updates anymore.
  
 For more details about the planning check out the [documentation page](https://docs.nextcloud.com/server/stable/admin_manual/release_schedule.html).
@@ -48,6 +46,8 @@ For more details about the planning check out the [documentation page](https://d
 -->
 
 ## EOL Versions
+
+📣 Hub 6 (27.1.x) was the successor to Hub 5 (27.0.x)
 
 | Version code | Version name | Release date      | End of life      | Current version          | Next version
 |:------------:|:------------:|:------------------|-----------------:|-------------------------:|-----------------------:
