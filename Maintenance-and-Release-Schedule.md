@@ -24,7 +24,6 @@ For more details about the planning check out the [documentation page](https://d
 | **Beta 3** | 2024-08-01    | 
 | **Beta 4** | 2024-08-06    | 
 | **Beta 5** | 2024-08-08    | 
-| **Beta 6** | 2024-08-14    | (optional)
 | **RC 1**   | 2024-08-15    | String freeze
 | **RC 2**   | 2024-08-22    | 
 | **RC 3**   | 2024-08-29    | 
