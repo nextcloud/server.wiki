@@ -1,9 +1,10 @@
 ## Currently maintained versions
 
-| Version code | Version name | Release date      | End of life      | Current version          | Next version
-|:------------:|:------------:|:------------------|-----------------:|-------------------------:|-------------------------:
-| **29**       | Hub 8        | 2024-04-24        | 2025-04          |  **29.0.6** (2024-09-03) |  **29.0.7**  (2024-09-12)
-| **28**       | Hub 7        | 2023-12-12        | 2024-12          |  **28.0.9** (2024-08-20) |  **28.0.10** (2024-09-12)
+| Version code | Version name | Release date      | End of life      | Current version           | Next version
+|:------------:|:------------:|:------------------|-----------------:|--------------------------:|--------------------------:
+| **30**       | Hub 9        | 2024-04-24        | 2025-04          |  **30.0.0**  (2024-09-14) |  **30.0.1**  (2024-10-10)
+| **29**       | Hub 8        | 2024-04-24        | 2025-04          |  **29.0.7**  (2024-09-12) |  **29.0.8**  (2024-10-10)
+| **28**       | Hub 7        | 2023-12-12        | 2024-12          |  **28.0.10** (2024-09-12) |  **28.0.11** (2024-10-10)
 
 
 Older version have reached their **End of Life** and do not receive any updates anymore.
@@ -11,25 +12,9 @@ Older version have reached their **End of Life** and do not receive any updates 
 For more details about the planning check out the [documentation page](https://docs.nextcloud.com/server/stable/admin_manual/release_schedule.html).
 
 
-## Nextcloud 30
+## Nextcloud 31
 
-|            | Date          | Info                                                     
-|:-----------|:--------------|:-----------------------------------------------------------------
-| **Daily**  | 2024-07-11    | Initial build to ensure builds/packaging/deployment works
-| **Daily**  | 2024-07-16    | External API freeze (relevant changes for other teams and app devs, like OCP and REST)
-| **Daily**  | 2024-07-18    | 
-| **Daily**  | 2024-07-23    | 
-| **Beta 1** | 2024-07-25    | Feature freeze, base for screenshots for launch marketing
-| **Beta 2** | 2024-07-30    | 
-| **Beta 3** | 2024-08-01    | 
-| **Beta 4** | 2024-08-06    | 
-| **Beta 5** | 2024-08-08    | 
-| **RC 1**   | 2024-08-15    | String freeze
-| **RC 2**   | 2024-08-22    | 
-| **RC 3**   | 2024-08-29    | 
-| **RC 4**   | 2024-09-05    | 
-| **RC 5**   | 2024-09-12    | 
-| **Final**  | 2024-09-14    | [Nextcloud Conference 2024](https://nextcloud.com/blog/nextcloud-conference-2024/)
+TBA
 
 <!--
 |            | Date          | Info                                                     
