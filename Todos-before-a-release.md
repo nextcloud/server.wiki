@@ -22,6 +22,7 @@ Check list for a release (copy it to a ticket and then tick of the checkboxes):
 * [ ] First RC of a major: enable daily build of the stable channel on the builder VM.
 * [ ] First RC of a major: add daily update path to client_updater
 * [ ] First RC of a major: Update the Nextcloud database fields description spreadsheet (ping all "php" team leads to review/update https://cloud.nextcloud.com/f/5866090)
+* [ ] First RC of a major: enable build dailies for stableXX
 * [ ] **marketing** sent customer newsletter with security and release date information
 * [ ] **marketing** prepare social media messages for the release next week for translation (deadline Wednesday 16:00 Berlin time)
 * [ ] **sysadmin** deploy on productive instance
