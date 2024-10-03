@@ -7,7 +7,7 @@
 | **28**       | Hub 7        | 2023-12-12        | 2024-12          |  **28.0.10** (2024-09-12) |  **28.0.11** (2024-10-10)
 
 
-Older version have reached their **End of Life** and do not receive any updates anymore.
+Older versions have reached their **End of Life** and do not receive any updates anymore.
  
 For more details about the planning check out the [documentation page](https://docs.nextcloud.com/server/stable/admin_manual/release_schedule.html).
 
