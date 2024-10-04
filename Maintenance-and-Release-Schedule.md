@@ -12,21 +12,38 @@ Older versions have reached their **End of Life** and do not receive any updates
 For more details about the planning check out the [documentation page](https://docs.nextcloud.com/server/stable/admin_manual/release_schedule.html).
 
 
-## Nextcloud 31
+## Nextcloud 31 (DRAFT)
 
-TBA
+|            | Date          | Info                                                     
+|:-----------|:--------------|:-----------------------------------------------------------------
+| **Daily**  | 2024-01-03    | External API freeze (relevant changes for other teams and app devs, like OCP and REST)
+| **Beta 1** | 2024-01-07    | Feature freeze, base for screenshots for launch marketing
+| **Beta 2** | 2024-01-09    | 
+| **Beta 3** | 2024-01-14    | 
+| **Beta 4** | 2024-01-16    | 
+| **Beta 5** | 2024-01-21    | 
+| **RC 1**   | 2024-01-23    | String freeze
+| **RC 2**   | 2024-01-30    | 
+| **RC 3**   | 2024-02-06    | 
+| **RC 4**   | 2024-02-23    | 
+| **RC 5**   | 2024-02-20    | 
+| **Final**  | 2024-02-25    | 
 
 <!--
 |            | Date          | Info                                                     
 |:-----------|:--------------|:-----------------------------------------------------------------
-| **Beta 1** | 2023-08-10    | feature freeze, base for screenshots for launch marketing
-| **Beta 2** | 2023-08-17    | 
-| **Beta 3** | 2023-08-24    | 
-| **RC 1**   | 2023-08-31    | string freeze
-| **RC 2**   | 2023-09-07    | 
-| **RC 3**   | 2023-09-12    |
-| **RC 4**   | 2023-09-14    |
-| **Final**  | 2023-09-16    | 
+| **Daily**  | 2024-01-03    | External API freeze (relevant changes for other teams and app devs, like OCP and REST)
+| **Beta 1** | 2024-01-07    | Feature freeze, base for screenshots for launch marketing
+| **Beta 2** | 2024-01-09    | 
+| **Beta 3** | 2024-01-14    | 
+| **Beta 4** | 2024-01-16    | 
+| **Beta 5** | 2024-01-21    | 
+| **RC 1**   | 2024-01-23    | String freeze
+| **RC 2**   | 2024-01-30    | 
+| **RC 3**   | 2024-02-06    | 
+| **RC 4**   | 2024-02-23    | 
+| **RC 5**   | 2024-02-20    | 
+| **Final**  | 2024-02-25    | 
 -->
 
 ## EOL Versions
