@@ -61,6 +61,7 @@ Check list for a release (copy it to a ticket and then tick of the checkboxes):
 * [ ] build and upload enterprise version
 * [ ] update customer updater server with enterprise version
 * [ ] for old releases: update the [changelogs on the portal](https://github.com/nextcloud-gmbh/portal.nextcloud.com/tree/main/content/Changelogs)
+* [ ] on first major: schedule bumping staged rollout bumps to 70% and 100%
 
 # Post processing (non-coding)
 
@@ -84,6 +85,7 @@ Check list for a release (copy it to a ticket and then tick of the checkboxes):
 * [ ] on stable channel creation/retirement: check [dependabot jobs](https://app.dependabot.com/accounts/nextcloud/repos/61813775)
 * [ ] on stable channel creation: change stable symlink on documentation to newest one
 * [ ] on stable channel creation/retirement: check the documentation build jobs for the current set of stable channels
+* [ ] schedule bumping staged rollout bumps to 70% and 100%
 * [ ] schedule a retrospective if applicable
 * [ ] inform sysadmins to update demo instances
 ```
