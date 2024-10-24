@@ -1,4 +1,4 @@
-## Currently maintained versions
+## Currently supported versions
 
 | Version code | Version name | Release date      | End of life      | Current version           | Next version
 |:------------:|:------------:|:------------------|-----------------:|--------------------------:|--------------------------:
@@ -6,11 +6,39 @@
 | **29**       | Hub 8        | 2024-04-24        | 2025-04          |  **29.0.8**  (2024-10-10) |  **29.0.9**  (2024-11-07)
 | **28**       | Hub 7        | 2023-12-12        | 2024-12          |  **28.0.11** (2024-10-10) |  **28.0.12** (2024-11-07)
 
-
 Older versions have reached their **End of Life** and do not receive any updates anymore.
  
 For more details about the planning check out the [documentation page](https://docs.nextcloud.com/server/stable/admin_manual/release_schedule.html).
 
+
+```mermaid
+---
+config:
+  theme: light
+---
+gantt
+    axisFormat %e %b %Y
+    todayMarker stroke-width:5px,stroke:#0f0,opacity:0.5,content: "Today"
+    v28 :a, 2023-12-12, 365d
+    v29 :b, 2024-04-24, 365d
+    v30 :c, 2024-09-14, 365d
+```
+
+
+```mermaid
+    %%{init: { 'logLevel': 'debug', 'theme': 'dark'  } }%%
+       timeline
+          Version code<br>(major)
+            : Version name 
+            : Initial release
+            : Supported Until
+            : Latest release
+            : Latest release date
+            : Next release
+          28 : Hub 7  : 12 Dec 2023 : 12 Dec 2024 : 28.0.11 : 10 Oct 2024 :  7 Nov 2024
+          29 : Hub 8  : 24 Apr 2024 : 24 Apr 2025 : 29.0.8  : 10 Oct 2024 :  7 Nov 2024
+          30 : Hub 9  : 14 Sep 2024 : 14 Sep 2025 : 30.0.1  : 17 Oct 2024 :  7 Nov 2024
+```
 
 ## Nextcloud 31 (DRAFT)
 
