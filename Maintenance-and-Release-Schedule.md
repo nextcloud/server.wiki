@@ -6,18 +6,12 @@ Major versions that have reached their **End of Life** no longer receive further
 
 For more details to help with planning your updates, check the [documentation page](https://docs.nextcloud.com/server/stable/admin_manual/release_schedule.html).
 
-```mermaid
----
-config:
-  theme: light
----
-gantt
-    axisFormat %e %b %Y
-    todayMarker stroke-width:5px,stroke:#0f0,opacity:0.5,content: "Today"
-    v28 :a, 2023-12-12, 365d
-    v29 :b, 2024-04-24, 365d
-    v30 :c, 2024-09-14, 365d
-```
+
+| Version code | Version name | Release date      | End of life      | Current version           | Next version
+|:------------:|:------------:|:------------------|-----------------:|--------------------------:|--------------------------:
+| **30**       | Hub 9        | 2024-09-14        | 2025-09          |  **30.0.1**  (2024-10-17) |  **30.0.2**  (2024-11-07)
+| **29**       | Hub 8        | 2024-04-24        | 2025-04          |  **29.0.8**  (2024-10-10) |  **29.0.9**  (2024-11-07)
+| **28**       | Hub 7        | 2023-12-12        | 2024-12          |  **28.0.11** (2024-10-10) |  **28.0.12** (2024-11-07)
 
 ```mermaid
     %%{init: { 'logLevel': 'debug', 'theme': 'dark'  } }%%
@@ -33,12 +27,6 @@ gantt
           29 : Hub 8  : 24 Apr 2024 : 24 Apr 2025 : 29.0.8  : 10 Oct 2024 :  7 Nov 2024
           30 : Hub 9  : 14 Sep 2024 : 14 Sep 2025 : 30.0.1  : 17 Oct 2024 :  7 Nov 2024
 ```
-
-| Version code | Version name | Release date      | End of life      | Current version           | Next version
-|:------------:|:------------:|:------------------|-----------------:|--------------------------:|--------------------------:
-| **30**       | Hub 9        | 2024-09-14        | 2025-09          |  **30.0.1**  (2024-10-17) |  **30.0.2**  (2024-11-07)
-| **29**       | Hub 8        | 2024-04-24        | 2025-04          |  **29.0.8**  (2024-10-10) |  **29.0.9**  (2024-11-07)
-| **28**       | Hub 7        | 2023-12-12        | 2024-12          |  **28.0.11** (2024-10-10) |  **28.0.12** (2024-11-07)
 
 ## Nextcloud 31 (DRAFT)
 
@@ -100,3 +88,21 @@ gantt
 | **10**       | 10           | 2016-08-25        | 2017-08          | 10.0.6 (2017-08-07)      | **End of Life**
 |  **9**       |  9           | 2016-03-08        | 2017-04          | 9.0.58 (2017-04-24)      | **End of Life**
  
+---
+
+```mermaid
+gantt
+
+    title Currently Supported Versions
+    axisFormat %e %b %Y
+    todayMarker stroke-width:5px,stroke:#0f0,opacity:0.5,content: "Today"
+
+    section Latest
+    Nextcloud 30 :crit,active,    v30, 2024-09-14, 365d
+
+    section Previous
+    Nextcloud 29 :active,    v29, 2024-04-24, 365d
+
+    section Last 
+    Nextcloud 28 :active,    v28, 2023-12-12, 365d
+```
