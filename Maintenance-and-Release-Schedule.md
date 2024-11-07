@@ -28,7 +28,7 @@ For more details to help with planning your updates, check the [documentation pa
           30 : Hub 9  : 14 Sep 2024 : 14 Sep 2025 : 30.0.1  : 17 Oct 2024 :  7 Nov 2024
 ```
 
-## Nextcloud 31 (DRAFT)
+## Nextcloud 31
 
 |            | Date          | Info                                                     
 |:-----------|:--------------|:-----------------------------------------------------------------
