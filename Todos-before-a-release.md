@@ -88,4 +88,12 @@ Check list for a release (copy it to a ticket and then tick of the checkboxes):
 * [ ] schedule bumping staged rollout bumps to 70% and 100%
 * [ ] schedule a retrospective if applicable
 * [ ] inform sysadmins to update demo instances
+
+# Pulling a release
+
+* [ ] inform in the forums about the pull and the outlook
+* [ ] on the download server, move the packages from `/server/releases` back to `/server/prereleases` 
+* [ ] on the updater_server, revert the the configuration update (master, then prod)
+* [ ] on the customer updater_server, revert the the configuration update (master, then prod)
+* [ ] for portal.nextcloud.com revert the release link updates
 ```
