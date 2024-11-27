@@ -91,6 +91,7 @@ Check list for a release (copy it to a ticket and then tick of the checkboxes):
 
 # Pulling a release
 
+* [ ] inform server packagers in the corresponding Talk channel about pulling the release (ideally give them as much time as possible)
 * [ ] inform in the forums about the pull and the outlook
 * [ ] on the download server, move the packages from `/server/releases` back to `/server/prereleases` 
 * [ ] on the updater_server, revert the the configuration update (master, then prod)
