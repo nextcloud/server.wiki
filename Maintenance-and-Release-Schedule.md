@@ -40,7 +40,7 @@ For more details to help with planning your updates, check the [documentation pa
 | **RC 1**   | 2025-01-23    | String freeze
 | **RC 2**   | 2025-01-30    | 
 | **RC 3**   | 2025-02-06    | 
-| **RC 4**   | 2025-02-23    | 
+| **RC 4**   | 2025-02-13    | 
 | **RC 5**   | 2025-02-20    | 
 | **Final**  | 2025-02-25    | 
 
