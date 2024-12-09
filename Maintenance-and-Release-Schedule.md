@@ -67,7 +67,7 @@ For more details to help with planning your updates, check the [documentation pa
 
 | Version code | Version name | Release date      | End of life      | Current version          | Next version
 |:------------:|:------------:|:------------------|-----------------:|-------------------------:|-----------------------:
-| **28**       | Hub 7        | 2023-12-12        | 2024-12          | 28.0.13 (2024-12-05)     | **End of Life**
+| **28**       | Hub 7        | 2023-12-12        | 2024-12          | 28.0.13 (2024-12-05)     | 28.0.14 (2024-12-12)
 | **27**       | Hub 6        | 2023-06-13        | 2024-06          | 27.1.11 (2024-06-25)     | **End of Life**
 | **26**       | Hub 4        | 2023-03-21        | 2024-03          | 26.0.13 (2024-03-28)     | **End of Life**
 | **25**       | Hub 3        | 2022-10-19        | 2023-10          | 25.0.13 (2023-10-26)     | **End of Life**
