@@ -37,7 +37,7 @@ For more details to help with planning your updates, check the [documentation pa
 | **Beta 3** | 2025-01-14    | 
 | **Beta 4** | 2025-01-16    | 
 | **Beta 5** | 2025-01-21    | 
-| **RC 1**   | 2025-01-23    | String freeze
+| **RC 1**   | 2025-01-23    | String freeze, Branch-off
 | **RC 2**   | 2025-01-30    | 
 | **RC 3**   | 2025-02-06    | 
 | **RC 4**   | 2025-02-13    | 
