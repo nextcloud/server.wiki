@@ -6,7 +6,7 @@ Check list for a release (copy it to a ticket and then tick of the checkboxes):
 
 # Monday before *maintenance RCs*; a week before *first major beta* 
 
-* [ ] Inform on both Engineering channel as well as internal Engineering ML about the RCs on Thurday (to avoid panic and saturated CI on Thu :sweat_smile:)
+* [ ] inform on both Engineering channel as well as internal Engineering ML about the RCs on Thurday (to avoid panic and saturated CI on Thu :sweat_smile:)
 
 # RC phase (up to one week before the release date)
 
@@ -14,6 +14,7 @@ Check list for a release (copy it to a ticket and then tick of the checkboxes):
   * when a PR requires development actions before merge, you may assign relevant persons
   * if moving a PR'S milestone for the third time without activity, warn it will be closed next time
   * when a PR's milestone was moved already three times without activity, close the PR
+* [ ] inform on both Engineering channel as well as internal Engineering ML that stable branches are frozen
 * [ ] create the RC packages using the release script (see README of release script)
 * [ ] upload the RC packages to the `/server/prereleases` folder of the download server
 * [ ] update the beta channel of the [updater_server](https://github.com/nextcloud/updater_server)
@@ -37,6 +38,7 @@ Check list for a release (copy it to a ticket and then tick of the checkboxes):
 * [ ] create the final packages using the release script (see README of release script)
 * [ ] upload the final packages to `/server/prereleases` folder of the download server
 * [ ] inform server packagers in the corresponding Talk channel about the availability of the archives
+* [ ] inform on both Engineering channel as well as internal Engineering ML that stable branches are unfrozen again
 * [ ] (maintenance only) provide the changelogs to Marketing person on duty (use the [changelog generator script](https://github.com/nextcloud/github_helper#changelog-generator))
 * [ ] **marketing** update the changelog on the website (use the [changelog generator script](https://github.com/nextcloud/github_helper#changelog-generator))
 * [ ] **marketing** prepare blog post, newsletter, social media messages (check the changelog for interesting features/fixes and possible screenshots)
