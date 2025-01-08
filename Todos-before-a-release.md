@@ -4,6 +4,10 @@ Check list for a release (copy it to a ticket and then tick of the checkboxes):
 # Beta phase (major releases)
 * [ ] add app store release (https://apps.nextcloud.com/admin/core/nextcloudrelease/add/)
 
+# Monday before *maintenance RCs*; a week before *first major beta* 
+
+* [ ] Inform on both Engineering channel as well as internal Engineering ML about the RCs on Thurday (to avoid panic and saturated CI on Thu :sweat_smile:)
+
 # RC phase (up to one week before the release date)
 
 * [ ] get all the pending backports merged to the stable branches ([check the milestones accross the organisation](https://github.com/issues?utf8=✓&q=is%3Aopen+user%3Anextcloud+archived%3Afalse+milestone%3A%22Nextcloud+13.0.2%22+))
