@@ -15,6 +15,7 @@ Check list for a release (copy it to a ticket and then tick of the checkboxes):
   * if moving a PR'S milestone for the third time without activity, warn it will be closed next time
   * when a PR's milestone was moved already three times without activity, close the PR
 * [ ] inform on both Engineering channel as well as internal Engineering ML that stable branches are frozen
+* [ ] First RC of a major: branch-off the stableXX branch from the default branch (see release script repo; use the [brancher](https://github.com/nextcloud/github_helper/tree/master/brancher))
 * [ ] create the RC packages using the release script (see README of release script)
 * [ ] upload the RC packages to the `/server/prereleases` folder of the download server
 * [ ] update the beta channel of the [updater_server](https://github.com/nextcloud/updater_server)
@@ -23,7 +24,6 @@ Check list for a release (copy it to a ticket and then tick of the checkboxes):
 * [ ] create releases from tags [on the server repo](https://github.com/nextcloud/server/tags). Tick "Set as a pre-release"!
 * [ ] ask in the forums for help (use the [changelog generator script](https://github.com/nextcloud/github_helper#changelog-generator))
 * [ ] prepare "What's new" server - [Example](https://github.com/nextcloud/changelog_server/pull/5)
-* [ ] First RC of a major: branch-off the stableXX branch from the default branch (use the [brancher](https://github.com/nextcloud/github_helper/tree/master/brancher))
 * [ ] First RC of a major: enable daily build of the stable channel on the builder VM.
 * [ ] First RC of a major: add daily update path to client_updater
 * [ ] First RC of a major: Update the Nextcloud database fields description spreadsheet (ping all "php" team leads to review/update https://cloud.nextcloud.com/f/5866090)
