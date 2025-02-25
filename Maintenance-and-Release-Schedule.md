@@ -9,8 +9,9 @@ For more details to help with planning your updates, check the [documentation pa
 
 | Version code | Version name | Release date      | End of life      | Current version           | Next version
 |:------------:|:------------:|:------------------|-----------------:|--------------------------:|--------------------------:
-| **30**       | Hub 9        | 2024-09-14        | 2025-09          |  **30.0.6**  (2025-02-13) |  **30.0.7**  (2025-03-13)
-| **29**       | Hub 8        | 2024-04-24        | 2025-04          |  **29.0.12** (2025-02-13) |  **29.0.13** (2025-03-13)
+| **31**       | Hub 10       | 2025-02-25        | 2026-02          |  **31.0.0**  (2025-02-25) |  **31.0.1**  (2025-03-13)
+| **30**       | Hub  9       | 2024-09-14        | 2025-09          |  **30.0.6**  (2025-02-13) |  **30.0.7**  (2025-03-13)
+| **29**       | Hub  8       | 2024-04-24        | 2025-04          |  **29.0.12** (2025-02-13) |  **29.0.13** (2025-03-13)
 
 
 ```mermaid
@@ -23,8 +24,9 @@ For more details to help with planning your updates, check the [documentation pa
             : Latest release
             : Latest release date
             : Next release
-          29 : Hub 8  : 24 Apr 2024 : 24 Apr 2025 : 29.0.11 : 16 Jan 2025 : 13 Feb 2025
-          30 : Hub 9  : 14 Sep 2024 : 14 Sep 2025 : 30.0.5  : 16 Jan 2025 : 13 Feb 2025
+          29 : Hub 8  : 24 Apr 2024 : 24 Apr 2025 : 29.0.12 : 13 Feb 2025 : 13 Mar 2025
+          30 : Hub 9  : 14 Sep 2024 : 14 Sep 2025 : 30.0.6  : 13 Feb 2025 : 13 Mar 2025
+          31 : Hub 10 : 25 Feb 2025 : 25 Feb 2026 : 31.0.0  : 25 Feb 2025 : 13 Mar 2025
 ```
 
 ## Nextcloud 31
