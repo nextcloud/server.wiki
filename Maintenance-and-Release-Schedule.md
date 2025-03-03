@@ -29,7 +29,11 @@ For more details to help with planning your updates, check the [documentation pa
           31 : Hub 10 : 25 Feb 2025 : 25 Feb 2026 : 31.0.0  : 25 Feb 2025 : 13 Mar 2025
 ```
 
-## Nextcloud 31
+## Nextcloud 32
+
+**TBA**
+
+<!--
 
 |            | Date          | Info                                                     
 |:-----------|:--------------|:-----------------------------------------------------------------
@@ -46,21 +50,6 @@ For more details to help with planning your updates, check the [documentation pa
 | **RC 5**   | 2025-02-20    | 
 | **Final**  | 2025-02-25    | 
 
-<!--
-|            | Date          | Info                                                     
-|:-----------|:--------------|:-----------------------------------------------------------------
-| **Daily**  | 2024-01-03    | External API freeze (relevant changes for other teams and app devs, like OCP and REST)
-| **Beta 1** | 2024-01-07    | Feature freeze, base for screenshots for launch marketing
-| **Beta 2** | 2024-01-09    | 
-| **Beta 3** | 2024-01-14    | 
-| **Beta 4** | 2024-01-16    | 
-| **Beta 5** | 2024-01-21    | 
-| **RC 1**   | 2024-01-23    | String freeze
-| **RC 2**   | 2024-01-30    | 
-| **RC 3**   | 2024-02-06    | 
-| **RC 4**   | 2024-02-23    | 
-| **RC 5**   | 2024-02-20    | 
-| **Final**  | 2024-02-25    | 
 -->
 
 ## EOL Versions
