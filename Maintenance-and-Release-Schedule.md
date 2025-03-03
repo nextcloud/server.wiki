@@ -89,11 +89,11 @@ gantt
     todayMarker stroke-width:5px,stroke:#0f0,opacity:0.5,content: "Today"
 
     section Latest
-    Nextcloud 30 :crit,active,    v30, 2024-09-14, 365d
+    Nextcloud 31 :crit,active,    v31, 2025-02-25, 365d
 
     section Previous
-    Nextcloud 29 :active,    v29, 2024-04-24, 365d
+    Nextcloud 30 :active,    v30, 2024-09-14, 365d
 
     section Last 
-    Nextcloud 28 :active,    v28, 2023-12-12, 365d
+    Nextcloud 29 :active,    v29, 2024-04-24, 365d
 ```
