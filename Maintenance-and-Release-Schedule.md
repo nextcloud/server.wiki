@@ -9,9 +9,8 @@ For more details to help with planning your updates, check the [documentation pa
 
 | Version code | Version name | Release date      | End of life      | Current version           | Next version
 |:------------:|:------------:|:------------------|-----------------:|--------------------------:|--------------------------:
-| **31**       | Hub 10       | 2025-02-25        | 2026-02          |  **31.0.2**  (2025-03-19) |  **31.0.3**  (2025-04-10)
-| **30**       | Hub  9       | 2024-09-14        | 2025-09          |  **30.0.8**  (2025-03-19) |  **30.0.9**  (2025-04-10)
-| **29**       | Hub  8       | 2024-04-24        | 2025-04          |  **29.0.14** (2025-03-19) |  **29.0.15** (2025-04-10)
+| **31**       | Hub 10       | 2025-02-25        | 2026-02          |  **31.0.3**  (2025-04-10) |  **31.0.3**  (2025-05-10)
+| **30**       | Hub  9       | 2024-09-14        | 2025-09          |  **30.0.9**  (2025-04-10) |  **30.0.9**  (2025-05-10)
 
 
 ```mermaid
@@ -24,9 +23,8 @@ For more details to help with planning your updates, check the [documentation pa
             : Latest release
             : Latest release date
             : Next release
-          29 : Hub 8  : 24 Apr 2024 : 24 Apr 2025 : 29.0.14 : 19 Mar 2025 : 10 Apr 2025
-          30 : Hub 9  : 14 Sep 2024 : 14 Sep 2025 : 30.0.8  : 19 Mar 2025 : 10 Apr 2025
-          31 : Hub 10 : 25 Feb 2025 : 25 Feb 2026 : 31.0.2  : 19 Mar 2025 : 10 Apr 2025
+          30 : Hub 9  : 14 Sep 2024 : 14 Sep 2025 : 30.0.9  : 10 Apr 2025 : 8 May 2025
+          31 : Hub 10 : 25 Feb 2025 : 25 Feb 2026 : 31.0.3  : 10 Apr 2025 : 8 May 2025
 ```
 
 ## Nextcloud 32
@@ -58,6 +56,7 @@ For more details to help with planning your updates, check the [documentation pa
 
 | Version code | Version name | Release date      | End of life      | Current version          | Next version
 |:------------:|:------------:|:------------------|-----------------:|-------------------------:|-----------------------:
+| **29**       | Hub 8        | 2024-04-24        | 2025-04          | 29.0.15 (2025-04-10)     | **End of Life**
 | **28**       | Hub 7        | 2023-12-12        | 2024-12          | 28.0.14 (2024-12-12)     | **End of Life**
 | **27**       | Hub 6        | 2023-06-13        | 2024-06          | 27.1.11 (2024-06-25)     | **End of Life**
 | **26**       | Hub 4        | 2023-03-21        | 2024-03          | 26.0.13 (2024-03-28)     | **End of Life**
