@@ -22,8 +22,8 @@ For more details to help with planning your updates, check the [documentation pa
             : Latest release
             : Latest release date
             : Next release
-          30 : Hub 9  : 14 Sep 2024 : 13 Sep 2025 : 30.0.14  : 10 July 2025 : 14 August 2025
-          31 : Hub 10 : 25 Feb 2025 : 24 Feb 2026 : 31.0.8  : 10 July 2025 : 14 August 2025
+          30 : Hub 9  : 14 Sep 2024 : 13 Sep 2025 : 30.0.13  : 10 July 2025 : 14 August 2025
+          31 : Hub 10 : 25 Feb 2025 : 24 Feb 2026 : 31.0.7  : 10 July 2025 : 14 August 2025
 ```
 
 ## Nextcloud 32
