@@ -21,9 +21,10 @@ Check list for a release (copy it to a ticket and then tick of the checkboxes):
 * [ ] update the beta channel of the [updater_server](https://github.com/nextcloud/updater_server)
 * [ ] test the updater_server on the internal updater server
 * [ ] check that the enterprise patches apply properly (see release script repo)
-* [ ] create releases from tags [on the server repo](https://github.com/nextcloud/server/tags). Tick "Set as a pre-release"!
-* [ ] ask in the forums for help (use the [changelog generator script](https://github.com/nextcloud/github_helper#changelog-generator))
-* [ ] prepare "What's new" server - [Example](https://github.com/nextcloud/changelog_server/pull/5)
+* [ ] create releases from tags [on the server repo](https://github.com/nextcloud/server/tags).
+      Tick "Set as a pre-release"!
+      Nowadays the script does it automatically. Verify them on both [nextcloud](https://github.com/nextcloud/server/releases) and [nextcloud-releases](https://github.com/nextcloud-releases/server/releases)
+* [ ] ask in the forums for help (See auto generated changelog in https://github.com/nextcloud-releases/server/releases)
 * [ ] First RC of a major: enable daily build of the stable channel on the builder VM.
 * [ ] First RC of a major: add daily update path to client_updater
 * [ ] First RC of a major: Update the Nextcloud database fields description spreadsheet (ping all "php" team leads to review/update https://cloud.nextcloud.com/f/5866090)
