@@ -22,7 +22,6 @@ For more details to help with planning your updates, check the [documentation pa
             : Latest release
             : Latest release date
             : Next release
-          30 : Hub 9  : 14 Sep 2024 : 13 Sep 2025 : 30.0.15  : 11 September 2025 : End of life
           31 : Hub 10 : 25 Feb 2025 : 24 Feb 2026 : 31.0.9  : 11 September 2025 : 16 October 2025
           32 : Hub 25 Autumn : 27 Sep 2025 : 26 Sep 2026 : 31.0.0  : --- : 27 September 2025
 ```
