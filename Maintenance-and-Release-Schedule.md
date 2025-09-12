@@ -7,10 +7,10 @@ Major versions that have reached their **End of Life** no longer receive further
 For more details to help with planning your updates, check the [documentation page](https://docs.nextcloud.com/server/stable/admin_manual/release_schedule.html).
 
 
-| Version code | Version name | Release date      | End of life      | Current version           | Next version
-|:------------:|:------------:|:------------------|-----------------:|--------------------------:|--------------------------:
-| **31**       | Hub 10       | 2025-02-25        | 2026-02          |  **31.0.9**  (2025-09-11) |  **31.0.10**  (2025-10-09)
-| **30**       | Hub  9       | 2024-09-14        | 2025-09          |  **30.0.15**  (2025-08-14) |  _End of life_
+| Version code | Version name  | Release date      | End of life      | Current version           | Next version
+|:------------:|:-------------:|:------------------|-----------------:|--------------------------:|--------------------------:
+| **32**       | Hub 25 Autumn | 2025-09-27        | 2026-09          |                           |  **32.0.0**  (2025-09-27)
+| **31**       | Hub 10        | 2025-02-25        | 2026-02          |  **31.0.9**  (2025-09-11) |  **31.0.10**  (2025-10-16)
 
 ```mermaid
     %%{init: { 'logLevel': 'debug', 'theme': 'dark'  } }%%
@@ -23,7 +23,8 @@ For more details to help with planning your updates, check the [documentation pa
             : Latest release date
             : Next release
           30 : Hub 9  : 14 Sep 2024 : 13 Sep 2025 : 30.0.15  : 11 September 2025 : End of life
-          31 : Hub 10 : 25 Feb 2025 : 24 Feb 2026 : 31.0.9  : 11 September 2025 : 9 October 2025
+          31 : Hub 10 : 25 Feb 2025 : 24 Feb 2026 : 31.0.9  : 11 September 2025 : 16 October 2025
+          32 : Hub 25 Autumn : 27 Sep 2025 : 26 Sep 2026 : 31.0.0  : --- : 27 September 2025
 ```
 
 ## Nextcloud 32
@@ -69,6 +70,7 @@ For more details to help with planning your updates, check the [documentation pa
 
 | Version code | Version name | Release date      | End of life      | Current version          | Next version
 |:------------:|:------------:|:------------------|-----------------:|-------------------------:|-----------------------:
+| **30**       | Hub 9        | 2024-09-14        | 2025-09          | 30.0.15 (2025-09-11)     | **End of Life**
 | **29**       | Hub 8        | 2024-04-24        | 2025-04          | 29.0.16 (2025-04-17)     | **End of Life**
 | **28**       | Hub 7        | 2023-12-12        | 2024-12          | 28.0.14 (2024-12-12)     | **End of Life**
 | **27**       | Hub 6        | 2023-06-13        | 2024-06          | 27.1.11 (2024-06-25)     | **End of Life**
