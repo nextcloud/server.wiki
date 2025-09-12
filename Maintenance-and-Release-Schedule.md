@@ -67,7 +67,7 @@ For more details to help with planning your updates, check the [documentation pa
 
 📣 Hub 6 (27.1.x) was the successor to Hub 5 (27.0.x)
 
-| Version code | Version name | Release date      | End of life      | last version             
+| Version code | Version name | Release date      | End of life      | Last version             
 |:------------:|:------------:|:------------------|-----------------:|-------------------------:
 | **30**       | Hub 9        | 2024-09-14        | 2025-09          | 30.0.15 (2025-09-11)
 | **29**       | Hub 8        | 2024-04-24        | 2025-04          | 29.0.16 (2025-04-17)
