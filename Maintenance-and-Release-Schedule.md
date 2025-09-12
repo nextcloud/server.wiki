@@ -69,7 +69,7 @@ For more details to help with planning your updates, check the [documentation pa
 
 | Version code | Version name | Release date      | End of life      | Current version          | Next version
 |:------------:|:------------:|:------------------|-----------------:|-------------------------:|-----------------------:
-| **30**       | Hub 9        | 2024-09-11        | 2025-09          | 30.0.15 (2025-09-11)     | **End of Life**
+| **30**       | Hub 9        | 2024-09-14        | 2025-09          | 30.0.15 (2025-09-11)     | **End of Life**
 | **29**       | Hub 8        | 2024-04-24        | 2025-04          | 29.0.16 (2025-04-17)     | **End of Life**
 | **28**       | Hub 7        | 2023-12-12        | 2024-12          | 28.0.14 (2024-12-12)     | **End of Life**
 | **27**       | Hub 6        | 2023-06-13        | 2024-06          | 27.1.11 (2024-06-25)     | **End of Life**
