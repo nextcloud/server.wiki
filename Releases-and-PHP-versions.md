@@ -1,3 +1,5 @@
+**Bold** = Recommended PHP Version for this Nextcloud Release
+
 |Nextcloud Version|Supported PHP Versions|
 |-|-|
 |31|8.1, 8.2, **8.3**, 8.4|
