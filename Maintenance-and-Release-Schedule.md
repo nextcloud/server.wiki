@@ -26,23 +26,6 @@ For more details to help with planning your updates, check the [documentation pa
           32 : Hub 25 Autumn : 27 Sep 2025 : 26 Sep 2026 : 32.0.0  : 27 September 2025 : 23 October 2025
 ```
 
-## Nextcloud 32
-
-|            | Date          | Info                                                     
-|:-----------|:--------------|:-----------------------------------------------------------------
-| **Daily**  | 2025-08-07    | Initial build to ensure builds/packaging/deployment works
-| **Daily**  | 2025-08-12    | 
-| **Daily**  | 2025-08-14    | External API freeze (relevant changes for other teams and app devs, like OCP and REST)
-| **Beta 1** | 2025-08-19    | Feature freeze, base for screenshots for launch marketing
-| **Beta 2** | 2025-08-21    | 
-| **Beta 3** | 2025-08-26    | 
-| **Beta 4** | 2025-08-28    | 
-| **Beta 5** | 2025-09-02    | 
-| **RC 1**   | 2025-09-04    | String freeze
-| **RC 2**   | 2025-09-11    | 
-| **RC 3**   | 2025-09-18    | 
-| **RC 4**   | 2025-09-25    | 
-| **Final**  | 2025-09-27    | [Nextcloud Conference 2025](https://nextcloud.com/conference-2025/)
 
 <!--
 
