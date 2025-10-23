@@ -9,8 +9,8 @@ For more details to help with planning your updates, check the [documentation pa
 
 | Version code | Version name  | Release date      | End of life      | Current version          | Next version
 |:------------:|:-------------:|:------------------|-----------------:|-------------------------:|--------------------------:
-| **32**       | Hub 25 Autumn | 2025-09-27        | 2026-09          | **32.0.0** (2025-09-27)  |  **32.0.1**  (2025-10-23)
-| **31**       | Hub 10        | 2025-02-25        | 2026-02          | **31.0.9** (2025-09-11)  |  **31.0.10** (2025-10-23)
+| **32**       | Hub 25 Autumn | 2025-09-27        | 2026-09          | **32.0.1** (2025-10-23)  |  **32.0.2**  (2025-11-20)
+| **31**       | Hub 10        | 2025-02-25        | 2026-02          | **31.0.10** (2025-10-23)  |  **31.0.11** (2025-11-20)
 
 ```mermaid
     %%{init: { 'logLevel': 'debug', 'theme': 'dark'  } }%%
@@ -22,8 +22,8 @@ For more details to help with planning your updates, check the [documentation pa
             : Latest release
             : Latest release date
             : Next release
-          31 : Hub 10 : 25 Feb 2025 : 24 Feb 2026 : 31.0.9  : 11 September 2025 : 23 October 2025
-          32 : Hub 25 Autumn : 27 Sep 2025 : 26 Sep 2026 : 32.0.0  : 27 September 2025 : 23 October 2025
+          31 : Hub 10 : 25 Feb 2025 : 24 Feb 2026 : 31.0.10  : 23 October 2025 : 20 November 2025
+          32 : Hub 25 Autumn : 27 Sep 2025 : 26 Sep 2026 : 32.0.1  : 23 October 2025 : 20 November 2025
 ```
 
 
@@ -52,7 +52,7 @@ For more details to help with planning your updates, check the [documentation pa
 
 | Version code | Version name | Release date      | End of life      | Last version             
 |:------------:|:------------:|:------------------|-----------------:|-------------------------:
-| **30**       | Hub 9        | 2024-09-11        | 2025-09          | 30.0.16 (2025-09-25)
+| **30**       | Hub 9        | 2024-09-11        | 2025-09          | 30.0.17 (2025-10-23)
 | **29**       | Hub 8        | 2024-04-24        | 2025-04          | 29.0.16 (2025-04-17)
 | **28**       | Hub 7        | 2023-12-12        | 2024-12          | 28.0.14 (2024-12-12)
 | **27**       | Hub 6        | 2023-06-13        | 2024-06          | 27.1.11 (2024-06-25)
