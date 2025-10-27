@@ -10,7 +10,7 @@ For more details to help with planning your updates, check the [documentation pa
 | Version code | Version name  | Release date      | End of life      | Current version          | Next version
 |:------------:|:-------------:|:------------------|-----------------:|-------------------------:|--------------------------:
 | **32**       | Hub 25 Autumn | 2025-09-27        | 2026-09          | **32.0.1** (2025-10-23)  |  **32.0.2**  (2025-11-20)
-| **31**       | Hub 10        | 2025-02-25        | 2026-02          | **31.0.10** (2025-10-23)  |  **31.0.11** (2025-11-20)
+| **31**       | Hub 10        | 2025-02-25        | 2026-02          | **31.0.10** (2025-10-23) |  **31.0.11** (2025-11-20)
 
 ```mermaid
     %%{init: { 'logLevel': 'debug', 'theme': 'dark'  } }%%
@@ -85,11 +85,8 @@ gantt
     todayMarker stroke-width:5px,stroke:#0f0,opacity:0.5,content: "Today"
 
     section Latest
-    Nextcloud 31 :crit,active,    v31, 2025-02-25, 365d
+    Nextcloud 32 :crit,active,    v32, 2025-09-27, 365d
 
     section Previous
-    Nextcloud 30 :active,    v30, 2024-09-14, 365d
-
-    section Last 
-    Nextcloud 29 :active,    v29, 2024-04-24, 365d
+    Nextcloud 31 :active,    v30, 2025-02-25, 365d
 ```
