@@ -13,4 +13,5 @@ Enterprise? Public Sector or Education user? You may want to have a look into ou
 
 - [:clipboard: Forum](https://help.nextcloud.com)
 - [:busts_in_silhouette: Facebook](https://facebook.com/Nextclouders)
+- [Mastodon](https://mastodon.xyz/@nextcloud)
 - [:hatching_chick: Twitter](https://twitter.com/Nextclouders)
