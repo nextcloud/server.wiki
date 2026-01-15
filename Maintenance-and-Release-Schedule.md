@@ -9,8 +9,8 @@ For more details to help with planning your updates, check the [documentation pa
 
 | Version code | Version name  | Release date      | End of life      | Current version          | Next version
 |:------------:|:-------------:|:------------------|-----------------:|-------------------------:|--------------------------:
-| **32**       | Hub 25 Autumn | 2025-09-27        | 2026-09          | **32.0.3** (2025-12-11)  |  **32.0.4**  (2026-01-15)
-| **31**       | Hub 10        | 2025-02-25        | 2026-02          | **31.0.12** (2025-12-11) |  **31.0.13** (2026-01-15)
+| **32**       | Hub 25 Autumn | 2025-09-27        | 2026-09          | **32.0.4** (2025-01-15)  |  **32.0.5**  (2026-02-12)
+| **31**       | Hub 10        | 2025-02-25        | 2026-02          | **31.0.13** (2025-01-15) |  **31.0.14** (2026-02-12)
 
 ```mermaid
     %%{init: { 'logLevel': 'debug', 'theme': 'dark'  } }%%
@@ -22,8 +22,8 @@ For more details to help with planning your updates, check the [documentation pa
             : Latest release
             : Latest release date
             : Next release
-          31 : Hub 10 : 25 Feb 2025 : 24 Feb 2026 : 31.0.12  : 11 December 2025 : 15 January 2026
-          32 : Hub 25 Autumn : 27 Sep 2025 : 26 Sep 2026 : 32.0.3  : 11 December 2025 : 15 January 2026
+          31 : Hub 10 : 25 Feb 2025 : 24 Feb 2026 : 31.0.13  : 15 January 2026 : 12 February 2026
+          32 : Hub 25 Autumn : 27 Sep 2025 : 26 Sep 2026 : 32.0.4 : 15 January 2026 : 12 February 2026
 %%          33 : Hub 26 Winter: 18 Feb 2026 : 17 Feb 2027 : 33.0.0  : 18 Feb 2026: -- March 2026
 ```
 
