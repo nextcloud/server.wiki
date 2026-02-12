@@ -86,10 +86,8 @@ gantt
     Nextcloud 33 :crit,active,    v33, 2026-02-18, 365d
 
     section Previous
-    section Latest
     Nextcloud 32 :crit,active,    v32, 2025-09-27, 365d
 
     section Last
-    section Previous
     Nextcloud 31 :active,    v30, 2025-02-25, 365d
 ```
