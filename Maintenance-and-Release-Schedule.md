@@ -9,7 +9,7 @@ For more details to help with planning your updates, check the [documentation pa
 
 | Version code | Version name  | Release date      | End of life      | Current version          | Next version
 |:------------:|:-------------:|:------------------|-----------------:|-------------------------:|--------------------------:
-| **33**       | Hub 26 Winter | 2026-02-18        | 2027-02          | **---**                  |  **33.0.0**  (2026-02-18)
+| **33**       | Hub 26 Winter | 2026-02-18        | 2027-02          | **33.0.0**  (2026-02-18) |  **33.0.1**  (2026-03-26)
 | **32**       | Hub 25 Autumn | 2025-09-27        | 2026-09          | **32.0.6**  (2026-02-12) |  **32.0.7**  (2026-03-26)
 
 ```mermaid
