@@ -26,22 +26,22 @@ For more details to help with planning your updates, check the [documentation pa
           33 : Hub 26 Winter : 18 Feb 2026 : 17 Feb 2027 : 33.0.0 : 18 February 2026: 26 March 2026
 ```
 
-## Nextcloud Hub 26 Winter (33.0.0)
+## Nextcloud Hub 26 Summer (34.0.0)
 
 |            | Date          | Info                                                     
 |:-----------|:--------------|:-----------------------------------------------------------------
-| **Daily**  | 2025-12-23    | Initial build to ensure builds/packaging/deployment works
-| **Daily**  | 2025-12-30    | External API freeze (relevant changes for other teams and app devs, like OCP and REST)
-| **Beta 1** | 2025-01-06    | Feature freeze, base for screenshots for launch marketing
-| **Beta 2** | 2026-01-08    | 
-| **Beta 3** | 2026-01-13    | 
-| **Beta 4** | 2026-01-15    | 
-| **Beta 5** | 2026-01-20    | 
-| **RC 1**   | 2026-01-22    | String freeze
-| **RC 2**   | 2026-01-29    | 
-| **RC 3**   | 2026-02-05    | 
-| **RC 4**   | 2026-02-12    | 
-| **Final**  | 2026-02-18    | Final/stable release
+| **Daily**  | 2025-12-21    | Initial build to ensure builds/packaging/deployment works
+| **Daily**  | 2025-12-24    | External API freeze (relevant changes for other teams and app devs, like OCP and REST)
+| **Beta 1** | 2025-04-28    | Feature freeze, base for screenshots for launch marketing
+| **Beta 2** | 2026-04-30    | 
+| **Beta 3** | 2026-05-05    | 
+| **Beta 4** | 2026-05-07    | 
+| **Beta 5** | 2026-05-12    | 
+| **RC 1**   | 2026-05-14    | String freeze
+| **RC 2**   | 2026-05-21    | 
+| **RC 3**   | 2026-05-28    | 
+| **RC 4**   | 2026-06-04    | 
+| **Final**  | 2026-06-09    | Final/stable release
 
 ## EOL Versions
 
