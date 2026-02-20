@@ -22,7 +22,7 @@ For more details to help with planning your updates, check the [documentation pa
             : Latest release
             : Latest release date
             : Next release
-          32 : Hub 25 Autumn : 27 Sep 2025 : 26 Sep 2026 : 32.0.5 : 12 February 2026: 26 March 2026
+          32 : Hub 25 Autumn : 27 Sep 2025 : 26 Sep 2026 : 32.0.6 : 12 February 2026: 26 March 2026
           33 : Hub 26 Winter : 18 Feb 2026 : 17 Feb 2027 : 33.0.0 : 18 February 2026: 26 March 2026
 ```
 
