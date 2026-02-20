@@ -30,9 +30,9 @@ For more details to help with planning your updates, check the [documentation pa
 
 |            | Date          | Info                                                     
 |:-----------|:--------------|:-----------------------------------------------------------------
-| **Daily**  | 2025-12-21    | Initial build to ensure builds/packaging/deployment works
-| **Daily**  | 2025-12-24    | External API freeze (relevant changes for other teams and app devs, like OCP and REST)
-| **Beta 1** | 2025-04-28    | Feature freeze, base for screenshots for launch marketing
+| **Daily**  | 2026-12-21    | Initial build to ensure builds/packaging/deployment works
+| **Daily**  | 2026-12-24    | External API freeze (relevant changes for other teams and app devs, like OCP and REST)
+| **Beta 1** | 2026-04-28    | Feature freeze, base for screenshots for launch marketing
 | **Beta 2** | 2026-04-30    | 
 | **Beta 3** | 2026-05-05    | 
 | **Beta 4** | 2026-05-07    | 
