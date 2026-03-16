@@ -24,6 +24,7 @@ For more details to help with planning your updates, check the [documentation pa
             : Next release
           32 : Hub 25 Autumn : 27 Sep 2025 : 26 Sep 2026 : 32.0.6 : 12 February 2026: 26 March 2026
           33 : Hub 26 Winter : 18 Feb 2026 : 17 Feb 2027 : 33.0.0 : 18 February 2026: 26 March 2026
+          %%34 : Hub 26 Spring : 09 Jun 2026 : 08 Jun 2027 : 34.0.0 : 09 June 2026: XX July 2026
 ```
 
 ## Nextcloud Hub 26 Spring (34.0.0)
@@ -82,12 +83,15 @@ gantt
     axisFormat %e %b %Y
     todayMarker stroke-width:5px,stroke:#0f0,opacity:0.5,content: "Today"
 
+    %%section Latest
+    %%Nextcloud 34 :crit,active,    v34, 2026-06-09, 365d
+
     section Latest
     Nextcloud 33 :crit,active,    v33, 2026-02-18, 365d
 
     section Previous
     Nextcloud 32 :active,    v32, 2025-09-27, 365d
 
-    section Last
-    Nextcloud 31 :active,    v30, 2025-02-25, 365d
+    %%section Last
+    %%Nextcloud 32 :active,    v32, 2025-09-27, 365d */
 ```
