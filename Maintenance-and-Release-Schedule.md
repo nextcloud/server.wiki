@@ -9,7 +9,7 @@ For more details to help with planning your updates, check the [documentation pa
 
 | Version code | Version name  | Release date      | End of life      | Current version          | Next version
 |:------------:|:-------------:|:------------------|-----------------:|-------------------------:|--------------------------:
-| **33**       | Hub 26 Winter | 2026-02-18        | 2027-02          | **33.0.3**  (2026-04-30) |  **33.0.9**  (2026-05-28)
+| **33**       | Hub 26 Winter | 2026-02-18        | 2027-02          | **33.0.3**  (2026-04-30) |  **33.0.4**  (2026-05-28)
 | **32**       | Hub 25 Autumn | 2025-09-27        | 2026-09          | **32.0.9**  (2026-04-30) |  **32.0.10**  (2026-05-28)
 
 ```mermaid
@@ -22,8 +22,8 @@ For more details to help with planning your updates, check the [documentation pa
             : Latest release
             : Latest release date
             : Next release
-          32 : Hub 25 Autumn : 27 Sep 2025 : 26 Sep 2026 : 32.0.8 : 30 April 2026: 28 May 2026
-          33 : Hub 26 Winter : 18 Feb 2026 : 17 Feb 2027 : 33.0.2 : 30 April 2026: 28 May 2026
+          32 : Hub 25 Autumn : 27 Sep 2025 : 26 Sep 2026 : 32.0.9 : 30 April 2026: 28 May 2026
+          33 : Hub 26 Winter : 18 Feb 2026 : 17 Feb 2027 : 33.0.3 : 30 April 2026: 28 May 2026
           %%34 : Hub 26 Spring : 09 Jun 2026 : 08 Jun 2027 : 34.0.0 : 09 June 2026: XX July 2026
 ```
 
