@@ -9,6 +9,7 @@ For more details to help with planning your updates, check the [documentation pa
 
 | Version code | Version name  | Release date      | End of life      | Current version          | Next version
 |:------------:|:-------------:|:------------------|-----------------:|-------------------------:|--------------------------:
+| **34**       | Hub 26 Spring | 2026-06-09        | 2027-06          | **34.0.0**  (2026-06-09) |  **34.0.1**  (2026-06-25)
 | **33**       | Hub 26 Winter | 2026-02-18        | 2027-02          | **33.0.5**  (2026-06-02) |  **33.0.6**  (2026-06-25)
 | **32**       | Hub 25 Autumn | 2025-09-27        | 2026-09          | **32.0.11** (2026-06-02) |  **32.0.12** (2026-06-25)
 
@@ -23,26 +24,27 @@ For more details to help with planning your updates, check the [documentation pa
             : Latest release date
             : Next release
           32 : Hub 25 Autumn : 27 Sep 2025 : 26 Sep 2026 : 32.0.11 : 02 June 2026: 25 June 2026
-          33 : Hub 26 Winter : 18 Feb 2026 : 17 Feb 2027 : 33.0.5 : 02 June 2026: 25 June 2026
-          %%34 : Hub 26 Spring : 09 Jun 2026 : 08 Jun 2027 : 34.0.0 : 09 June 2026: XX July 2026
+          33 : Hub 26 Winter : 18 Feb 2026 : 17 Feb 2027 : 33.0.5  : 02 June 2026: 25 June 2026
+          34 : Hub 26 Spring : 09 Jun 2026 : 08 Jun 2027 : 34.0.0  : 09 June 2026: 25 June 2026
 ```
 
-## Nextcloud Hub 26 Spring (34.0.0)
+## Nextcloud Hub 27 Autumn (35.0.0)
 
 |            | Date          | Info                                                     
 |:-----------|:--------------|:-----------------------------------------------------------------
-| **Daily**  | 2026-04-21    | Initial build to ensure builds/packaging/deployment works
-| **Daily**  | 2026-04-24    | External API freeze (relevant changes for other teams and app devs, like OCP and REST)
-| **Beta 1** | 2026-04-28    | Feature freeze, base for screenshots for launch marketing
-| **Beta 2** | 2026-04-30    | 
-| **Beta 3** | 2026-05-05    | 
-| **Beta 4** | 2026-05-07    | 
-| **Beta 5** | 2026-05-12    | 
-| **RC 1**   | 2026-05-14    | String freeze
-| **RC 2**   | 2026-05-21    | 
-| **RC 3**   | 2026-05-28    | 
-| **RC 4**   | 2026-06-04    | 
-| **Final**  | 2026-06-09    | Final/stable release
+| **Daily**  | 2026-08-04    | Initial build to ensure builds/packaging/deployment works
+| **Daily**  | 2026-08-07    | External API freeze (relevant changes for other teams and app devs, like OCP and REST)
+| **Beta 1** | 2026-08-11    | Feature freeze, base for screenshots for launch marketing
+| **Beta 2** | 2026-08-13    | 
+| **Beta 3** | 2026-08-18    | 
+| **Beta 4** | 2026-08-20    | 
+| **Beta 5** | 2026-08-25    | 
+| **RC 1**   | 2026-08-27    | String freeze
+| **RC 2**   | 2026-09-03    | 
+| **RC 3**   | 2026-09-10    | 
+| **RC 4**   | 2026-09-17    | 
+| **Final**  | 2026-09-22    | Final/stable release
+
 
 ## EOL Versions
 
@@ -83,15 +85,12 @@ gantt
     axisFormat %e %b %Y
     todayMarker stroke-width:5px,stroke:#0f0,opacity:0.5,content: "Today"
 
-    %%section Latest
-    %%Nextcloud 34 :crit,active,    v34, 2026-06-09, 365d
-
     section Latest
-    Nextcloud 33 :crit,active,    v33, 2026-02-18, 365d
+    Nextcloud 34 :crit,active,    v34, 2026-06-09, 365d
 
     section Previous
-    Nextcloud 32 :active,    v32, 2025-09-27, 365d
+    Nextcloud 33 :active,    v33, 2026-02-18, 365d
 
-    %%section Last
-    %%Nextcloud 32 :active,    v32, 2025-09-27, 365d */
+    section Last
+    Nextcloud 32 :active,    v32, 2025-09-27, 365d
 ```
