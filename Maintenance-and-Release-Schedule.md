@@ -28,7 +28,7 @@ For more details to help with planning your updates, check the [documentation pa
           34 : Hub 26 Spring : 09 Jun 2026 : 08 Jun 2027 : 34.0.0  : 09 June 2026: 25 June 2026
 ```
 
-## Nextcloud Hub 27 Summer (35.0.0)
+## Nextcloud Hub 26 Summer (35.0.0)
 
 |            | Date          | Info                                                     
 |:-----------|:--------------|:-----------------------------------------------------------------
