@@ -32,18 +32,16 @@ For more details to help with planning your updates, check the [documentation pa
 
 |            | Date          | Info                                                     
 |:-----------|:--------------|:-----------------------------------------------------------------
-| **Daily**  | 2026-08-04    | Initial build to ensure builds/packaging/deployment works
 | **Daily**  | 2026-08-07    | External API freeze (relevant changes for other teams and app devs, like OCP and REST)
 | **Beta 1** | 2026-08-11    | Feature freeze, base for screenshots for launch marketing
 | **Beta 2** | 2026-08-13    | 
 | **Beta 3** | 2026-08-18    | 
-| **Beta 4** | 2026-08-20    | 
-| **Beta 5** | 2026-08-25    | 
-| **RC 1**   | 2026-08-27    | String freeze
-| **RC 2**   | 2026-09-03    | 
-| **RC 3**   | 2026-09-10    | 
-| **RC 4**   | 2026-09-17    | 
-| **Final**  | 2026-09-22    | Final/stable release
+| **RC 1**   | 2026-08-20    | 
+| **RC 2**   | 2026-08-25    | String freeze
+| **RC 3**   | 2026-08-27    | 
+| **RC 4**   | 2026-09-03    | 
+| **RC 5**   | 2026-09-10    | 
+| **Final**  | 2026-09-16    | Final/stable release (date not final, but will be pre-conf)
 
 
 ## EOL Versions
