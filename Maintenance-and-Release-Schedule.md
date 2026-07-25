@@ -9,9 +9,9 @@ For more details to help with planning your updates, check the [documentation pa
 
 | Version code | Version name  | Release date      | End of life      | Current version          | Next version
 |:------------:|:-------------:|:------------------|-----------------:|-------------------------:|--------------------------:
-| **34**       | Hub 26 Spring | 2026-06-09        | 2027-06          | **34.0.1**  (2026-06-25) |  **34.0.2**  (2026-07-23)
-| **33**       | Hub 26 Winter | 2026-02-18        | 2027-02          | **33.0.6**  (2026-06-25) |  **33.0.7**  (2026-07-23)
-| **32**       | Hub 25 Autumn | 2025-09-27        | 2026-09          | **32.0.12** (2026-06-25) |  **32.0.13** (2026-07-23)
+| **34**       | Hub 26 Spring | 2026-06-09        | 2027-06          | **34.0.2**  (2026-07-23) |  **34.0.3**  (2026-08-13)
+| **33**       | Hub 26 Winter | 2026-02-18        | 2027-02          | **33.0.7**  (2026-07-23) |  **33.0.8**  (2026-08-13)
+| **32**       | Hub 25 Autumn | 2025-09-27        | 2026-09          | **32.0.13** (2026-07-23) |  **32.0.14** (2026-08-13)
 
 ```mermaid
     %%{init: { 'logLevel': 'debug', 'theme': 'dark'  } }%%
@@ -23,9 +23,9 @@ For more details to help with planning your updates, check the [documentation pa
             : Latest release
             : Latest release date
             : Next release
-          32 : Hub 25 Autumn : 27 Sep 2025 : 26 Sep 2026 : 32.0.12 : 25 June 2026: 23 July 2026
-          33 : Hub 26 Winter : 18 Feb 2026 : 17 Feb 2027 : 33.0.6  : 25 June 2026: 23 July 2026
-          34 : Hub 26 Spring : 09 Jun 2026 : 08 Jun 2027 : 34.0.1  : 25 June 2026: 23 July 2026
+          32 : Hub 25 Autumn : 27 Sep 2025 : 26 Sep 2026 : 32.0.13 : 23 July 2026: 13 August 2026
+          33 : Hub 26 Winter : 18 Feb 2026 : 17 Feb 2027 : 33.0.7  : 23 July 2026: 13 August 2026
+          34 : Hub 26 Spring : 09 Jun 2026 : 08 Jun 2027 : 34.0.2  : 23 July 2026: 13 August 2026
 ```
 
 ## Nextcloud Hub 26 Summer (35.0.0)
