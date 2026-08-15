@@ -23,9 +23,9 @@ For more details to help with planning your updates, check the [documentation pa
             : Latest release
             : Latest release date
             : Next release
-          32 : Hub 25 Autumn : 27 Sep 2025 : 26 Sep 2026 : 32.0.13 : 13 August 2026: 10 September 2026
-          33 : Hub 26 Winter : 18 Feb 2026 : 17 Feb 2027 : 33.0.7  : 13 August 2026: 10 September 2026
-          34 : Hub 26 Spring : 09 Jun 2026 : 08 Jun 2027 : 34.0.2  : 13 August 2026: 10 September 2026
+          32 : Hub 25 Autumn : 27 Sep 2025 : 26 Sep 2026 : 32.0.14 : 13 August 2026: 10 September 2026
+          33 : Hub 26 Winter : 18 Feb 2026 : 17 Feb 2027 : 33.0.8  : 13 August 2026: 10 September 2026
+          34 : Hub 26 Spring : 09 Jun 2026 : 08 Jun 2027 : 34.0.3  : 13 August 2026: 10 September 2026
 ```
 
 ## Nextcloud Hub 26 Summer (35.0.0)
