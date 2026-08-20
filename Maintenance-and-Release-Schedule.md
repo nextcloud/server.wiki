@@ -36,11 +36,11 @@ For more details to help with planning your updates, check the [documentation pa
 | **Beta 1** | 2026-08-11    | Feature freeze, base for screenshots for launch marketing
 | **Beta 2** | 2026-08-13    | 
 | **Beta 3** | 2026-08-18    | 
-| **RC 1**   | 2026-08-20    | 
-| **RC 2**   | 2026-08-25    | String freeze / Branch-off
-| **RC 3**   | 2026-08-27    | 
-| **RC 4**   | 2026-09-03    | 
-| **RC 5**   | 2026-09-10    | 
+| **Beta 4**   | 2026-08-20    | 
+| **RC 1**   | 2026-08-25    | String freeze / Branch-off
+| **RC 2**   | 2026-08-27    | 
+| **RC 3**   | 2026-09-03    | 
+| **RC 4**   | 2026-09-10    | 
 | **Final**  | 2026-09-16    | Final/stable release (date not final, but will be pre-conf)
 
 
