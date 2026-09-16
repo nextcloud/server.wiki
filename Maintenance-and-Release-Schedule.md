@@ -9,6 +9,7 @@ For more details to help with planning your updates, check the [documentation pa
 
 | Version code | Version name  | Release date      | End of life      | Current version          | Next version
 |:------------:|:-------------:|:------------------|-----------------:|-------------------------:|--------------------------:
+| **35**       | Hub 26 Summer | 2026-09-16        | 2027-09          | **35.0.0**  (2026-09-16) |  **35.0.1**  (2026-10-15)
 | **34**       | Hub 26 Spring | 2026-06-09        | 2027-06          | **34.0.4**  (2026-09-10) |  **34.0.5**  (2026-10-15)
 | **33**       | Hub 26 Winter | 2026-02-18        | 2027-02          | **33.0.9**  (2026-09-10) |  **33.0.10** (2026-10-15)
 
@@ -24,23 +25,26 @@ For more details to help with planning your updates, check the [documentation pa
             : Next release
           33 : Hub 26 Winter : 18 Feb 2026 : 17 Feb 2027 : 33.0.9  : 10 September 2026: 15 October 2026
           34 : Hub 26 Spring : 09 Jun 2026 : 08 Jun 2027 : 34.0.4  : 10 September 2026: 15 October 2026
+          35 : Hub 26 Summer : 16 Sep 2026 : 15 Sep 2027 : 35.0.0  : 16 September 2026: 15 October 2026
 ```
 
-## Nextcloud Hub 26 Summer (35.0.0)
+## Nextcloud Hub 27 Winter (36.0.0)
 
+TBA
+<!--
 |            | Date          | Info                                                     
 |:-----------|:--------------|:-----------------------------------------------------------------
 | **Daily**  | 2026-08-07    | External API freeze (relevant changes for other teams and app devs, like OCP and REST)
 | **Beta 1** | 2026-08-11    | Feature freeze, base for screenshots for launch marketing
 | **Beta 2** | 2026-08-13    | 
 | **Beta 3** | 2026-08-18    | 
-| **Beta 4**   | 2026-08-20    | 
+| **Beta 4** | 2026-08-20    | 
 | **RC 1**   | 2026-08-25    | String freeze / Branch-off
 | **RC 2**   | 2026-08-27    | 
 | **RC 3**   | 2026-09-03    | 
 | **RC 4**   | 2026-09-10    | 
 | **Final**  | 2026-09-16    | Final/stable release (date not final, but will be pre-conf)
-
+-->
 
 ## EOL Versions
 
@@ -83,11 +87,11 @@ gantt
     todayMarker stroke-width:5px,stroke:#0f0,opacity:0.5,content: "Today"
 
     section Latest
-    Nextcloud 34 :crit,active,    v34, 2026-06-09, 365d
+    Nextcloud 35 :crit,active,    v35, 2026-09-16, 365d
 
     section Previous
-    Nextcloud 33 :active,    v33, 2026-02-18, 365d
+    Nextcloud 34 :active,    v34, 2026-06-09, 365d
 
     section Last
-    Nextcloud 32 :active,    v32, 2025-09-27, 365d
+    Nextcloud 33 :active,    v33, 2026-02-18, 365d
 ```
