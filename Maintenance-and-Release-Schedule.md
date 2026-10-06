@@ -30,20 +30,33 @@ For more details to help with planning your updates, check the [documentation pa
 
 ## Nextcloud Hub 27 Winter (36.0.0)
 
-TBA
-<!--
-|            | Date          | Info                                                     
+**DRAFT**
+|            | Date          | Info
 |:-----------|:--------------|:-----------------------------------------------------------------
-| **Daily**  | 2026-08-07    | External API freeze (relevant changes for other teams and app devs, like OCP and REST)
-| **Beta 1** | 2026-08-11    | Feature freeze, base for screenshots for launch marketing
-| **Beta 2** | 2026-08-13    | 
-| **Beta 3** | 2026-08-18    | 
-| **Beta 4** | 2026-08-20    | 
-| **RC 1**   | 2026-08-25    | String freeze / Branch-off
-| **RC 2**   | 2026-08-27    | 
-| **RC 3**   | 2026-09-03    | 
-| **RC 4**   | 2026-09-10    | 
-| **Final**  | 2026-09-16    | Final/stable release (date not final, but will be pre-conf)
+| **Daily**  | 2027-01-08    | External API freeze (relevant changes for other teams and app devs, like OCP and REST)
+| **Beta 1** | 2027-01-12    | Feature freeze, base for screenshots for launch marketing
+| **Beta 2** | 2027-01-14    |
+| **Beta 3** | 2027-01-19    |
+| **Beta 4** | 2027-01-21    |
+| **RC 1**   | 2027-01-26    | String freeze / Branch-off
+| **RC 2**   | 2027-01-28    |
+| **RC 3**   | 2027-02-04    |
+| **RC 4**   | 2027-02-11    |
+| **Final**  | 2027-02-17    | Final/stable release
+
+<!--
+|            | Date          | Info
+|:-----------|:--------------|:-----------------------------------------------------------------
+| **Daily**  | 2027-04-30    | External API freeze (relevant changes for other teams and app devs, like OCP and REST)
+| **Beta 1** | 2027-05-04    | Feature freeze, base for screenshots for launch marketing
+| **Beta 2** | 2027-05-07    |
+| **Beta 3** | 2027-05-11    |
+| **Beta 4** | 2027-05-13    |
+| **RC 1**   | 2027-05-18    | String freeze / Branch-off
+| **RC 2**   | 2027-05-20    |
+| **RC 3**   | 2027-05-26    |
+| **RC 4**   | 2027-06-03    |
+| **Final**  | 2027-06-10    | Final/stable release
 -->
 
 ## EOL Versions
