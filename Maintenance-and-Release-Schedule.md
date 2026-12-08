@@ -30,7 +30,6 @@ For more details to help with planning your updates, check the [documentation pa
 
 ## Nextcloud Hub 27 Winter (36.0.0)
 
-**DRAFT**
 |            | Date          | Info
 |:-----------|:--------------|:-----------------------------------------------------------------
 | **Daily**  | 2027-01-08    | External API freeze (relevant changes for other teams and app devs, like OCP and REST)
